@@ -1,21 +1,381 @@
 [
   {
+    "slug": "news-099188dc1b6a77666818",
+    "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+    "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+    "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+    "category": "Business",
+    "source": "BBC News",
+    "publishedAt": "2026-12-09T17:57:17.000Z"
+  },
+  {
+    "slug": "news-505938985f46da939780",
+    "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber attack",
+    "summary": "Other personal information including names and dates of birth have been compromised in the incident.",
+    "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+    "category": "Business",
+    "source": "BBC News",
+    "publishedAt": "2026-12-09T17:56:54.000Z"
+  },
+  {
+    "slug": "news-27c59f5352b50eed8b98",
+    "title": "Fury-Joshua news conference descends into chaos",
+    "summary": "Tyson Fury and Anthony Joshua's final news conference descended into extraordinary scenes of disorder as the pair prepare to settle their differences in the ring on Saturday in Cardiff.",
+    "link": "https://www.bbc.co.uk/sport/boxing/videos/cme87px6d86xo?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-09T17:41:51.000Z"
+  },
+  {
+    "slug": "news-2afd720f27eade53411c",
+    "title": "Decade of acrimony spills out at chaotic Fury-AJ news conference",
+    "summary": "A coin toss, 20 minutes of incessant arguing and a decade's worth of grievances spill out as Tyson Fury and Anthony Joshua's final news conference descends into disorder.",
+    "link": "https://www.bbc.co.uk/sport/boxing/articles/cq39g23vx3d8o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-09T17:40:16.000Z"
+  },
+  {
+    "slug": "news-c571ac7a9312571c3b59",
+    "title": "Norwich City boss Clement diagnosed with cancer",
+    "summary": "Norwich City head coach Philippe Clement announces he has been diagnosed with pancreatic cancer and he will have an \"extended period of medical leave\" from the Championship club.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-09T17:37:23.000Z"
+  },
+  {
+    "slug": "news-2fcd3e979585be483028",
+    "title": "Councils warn adding BBC levy to council tax could see non-payment rise",
+    "summary": "Andy Burnham repeatedly refused to rule out various options to fund the BBC, including adding a charge to household bills.",
+    "link": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
+    "category": "Culture",
+    "source": "BBC News",
+    "publishedAt": "2026-12-09T17:30:17.000Z"
+  },
+  {
+    "slug": "news-f750af95f1941abe563c",
+    "title": "'Built for her' - Brighton unveil updated women's stadium plans",
+    "summary": "Brighton women unveil updated plans for their bespoke stadium, which is proposed to open for the 2030-31 season.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwz0k2442pdro?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-09T17:10:14.000Z"
+  },
+  {
+    "slug": "news-d013738b233fa491bcb9",
+    "title": "One in five women unpaid at recent international tournaments",
+    "summary": "One in five female players at recent international tournaments received no payment while fewer than half had medical screenings, according to a report by the global footballers' union.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmkgdp49n9k4o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-09T17:01:50.000Z"
+  },
+  {
+    "slug": "news-245c981f48d895475534",
+    "title": "Elephant grave offers rare glimpse into life of early humans",
+    "summary": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
+    "link": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
+    "category": "Science",
+    "source": "BBC News",
+    "publishedAt": "2026-12-09T16:15:16.000Z"
+  },
+  {
+    "slug": "news-417e8ea5f8739dd61880",
+    "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
+    "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
+    "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+    "category": "Business",
+    "source": "BBC News",
+    "publishedAt": "2026-12-09T16:08:33.000Z"
+  },
+  {
+    "slug": "news-387e00ce4f74415cdcd7",
+    "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+    "summary": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
+    "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+    "category": "Business",
+    "source": "BBC News",
+    "publishedAt": "2026-12-09T16:08:16.000Z"
+  },
+  {
+    "slug": "news-4ea55ea8286aa9b5afc9",
+    "title": "The 'Scottish Messi' on verge of leading team to MLS Cup final",
+    "summary": "Ryan Gauld registered three assists and a goal to send Vancouver Whitecaps to the MLS Western Conference Final - could the 'Scottish Messi' be on the verge of a major title?",
+    "link": "https://www.bbc.co.uk/sport/football/articles/ckz6q276lz3eo?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-09T16:03:21.000Z"
+  },
+  {
+    "slug": "news-65896e5cac3a46d55635",
+    "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+    "summary": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
+    "link": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-09T15:45:58.000Z"
+  },
+  {
+    "slug": "news-13c06f0f478f3c0baa40",
+    "title": "Bowlers shine but familiar errors hurt England in warm-up",
+    "summary": "England dismiss a Cricket South Africa XI for 52 but familiar batting errors prevent further time in the middle on day one of their warm-up in Durban.",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cvze72kld87go?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-09T15:43:00.000Z"
+  },
+  {
+    "slug": "news-f9e09f50a23d32d3ef36",
+    "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+    "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+    "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-09T15:39:22.000Z"
+  },
+  {
+    "slug": "news-8cb15b294d6cd3f16240",
+    "title": "Why the Man City scandal has been met by wall of silence in Abu Dhabi",
+    "summary": "The scandal hasn't done Abu Dhabi's reputation in the UK any good, but whether that applies more broadly is up for debate.",
+    "link": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-09T14:44:10.000Z"
+  },
+  {
+    "slug": "news-a753af5c5c67479dc260",
+    "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+    "summary": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
+    "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-09T14:14:29.000Z"
+  },
+  {
+    "slug": "news-b875421639614678ec34",
+    "title": "'Please keep the secrets of  Avengers: Doomsday', directors tell fans",
+    "summary": "The Russo brothers ask fans to not to spoil the latest film in the Marvel Cinematic Universe.",
+    "link": "https://www.bbc.co.uk/news/articles/c3x291kjrwqpo?at_medium=RSS&at_campaign=rss",
+    "category": "Culture",
+    "source": "BBC News",
+    "publishedAt": "2026-12-09T14:13:06.000Z"
+  },
+  {
+    "slug": "news-85f3bc4e10177d194b1a",
+    "title": "Concern or defiance? Man City fans' verdict on the club they love",
+    "summary": "How Manchester City fans view their club following the release of the full report into the 114 charges of financial irregularities.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm9d73e63ydxo?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-09T13:36:11.000Z"
+  },
+  {
+    "slug": "news-8f69748fa9b2199ea755",
+    "title": "Aussie star Caslick '100% open' to Red Roses switch",
+    "summary": "Charlotte Caslick, an Olympic gold medallist and two-time Sevens player of the year, says she would be interested in switching allegiance from Australia",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c60qj22k0980o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-09T13:18:52.000Z"
+  },
+  {
+    "slug": "news-bda34004dc7fed90df92",
+    "title": "Ex-Villa keeper Martinez says Birmingham is 'ugly' and like a 'cemetery'",
+    "summary": "Former Aston Villa goalkeeper Emi Martinez describes Birmingham as a \"cemetery\" as he compares the city to London.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cqj3kpp0p32ko?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-09T13:17:52.000Z"
+  },
+  {
+    "slug": "news-68361ac2a332c3372bd0",
+    "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+    "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+    "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+    "category": "Technology",
+    "source": "BBC News",
+    "publishedAt": "2026-12-09T13:09:45.000Z"
+  },
+  {
     "slug": "news-df6ebe13072f3d78a443",
-    "title": "Anthropic restricts new Claude AI models over hacking fears",
-    "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of an AI attack.",
+    "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+    "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
     "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
     "category": "Business",
     "source": "BBC News",
-    "publishedAt": "2026-12-09T01:52:49.000Z"
+    "publishedAt": "2026-12-09T13:08:04.000Z"
+  },
+  {
+    "slug": "news-b6f7d6d4d5f93ecb2040",
+    "title": "Iran in public shutdown over flu outbreak and gas shortages",
+    "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+    "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-09T12:49:43.000Z"
+  },
+  {
+    "slug": "news-b19a9528028476902b07",
+    "title": "Eriksen retires months after collapsing on pitch for second time",
+    "summary": "Former Tottenham, Brentford and Manchester United midfielder Christian Eriksen retires from professional football at the age of 34.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/ck79244559y1o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-09T12:31:18.000Z"
+  },
+  {
+    "slug": "news-e7659e0547650a4f8aae",
+    "title": "Tiny footprints lead to new nests of the elusive dormouse",
+    "summary": "More than 30 volunteers spent six months on the Gower Peninsula looking for signs of the fluffy creature.",
+    "link": "https://www.bbc.co.uk/news/articles/cmz742w13v29o?at_medium=RSS&at_campaign=rss",
+    "category": "Science",
+    "source": "BBC News",
+    "publishedAt": "2026-12-09T11:25:28.000Z"
+  },
+  {
+    "slug": "news-4d072d73ae752ba41583",
+    "title": "L&G confirms it will lose more than 300 staff",
+    "summary": "The latest announcement is part of the company's job cuts plan unveiled in September.",
+    "link": "https://www.bbc.co.uk/news/articles/cqly4prvdv36o?at_medium=RSS&at_campaign=rss",
+    "category": "Business",
+    "source": "BBC News",
+    "publishedAt": "2026-12-09T11:17:27.000Z"
+  },
+  {
+    "slug": "news-9c48e4c91b4fcdf00b51",
+    "title": "TikTok first company to be fined under Australia's social media ban",
+    "summary": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
+    "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+    "category": "Technology",
+    "source": "BBC News",
+    "publishedAt": "2026-12-09T11:01:36.000Z"
+  },
+  {
+    "slug": "news-dbb67e0c2b1ee3e973ab",
+    "title": "Hacking suspects face online curbs in UK cyber crime action plan",
+    "summary": "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan.",
+    "link": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
+    "category": "Technology",
+    "source": "BBC News",
+    "publishedAt": "2026-12-09T10:44:41.000Z"
+  },
+  {
+    "slug": "news-57d4bbe39066b896f2df",
+    "title": "Boos for Australia captain Cummins as Clayton makes century on debut",
+    "summary": "Captain Pat Cummins is booed by parts of the Australian crowd in the first Test against New Zealand on his first appearance since the sandpapergate scandal reignited.",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cvwy02kz20jko?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-09T10:38:24.000Z"
+  },
+  {
+    "slug": "news-f04f6f3b896f21c4a01a",
+    "title": "Raducanu set for Grand Slam return in Australia",
+    "summary": "Former British number one Emma Raducanu is named on the entry list for the Australian Open in January.",
+    "link": "https://www.bbc.co.uk/sport/tennis/articles/c3vg2zlj5yzvo?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-09T10:36:09.000Z"
+  },
+  {
+    "slug": "news-168b07007d8d5ae174a2",
+    "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+    "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+    "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-09T10:33:42.000Z"
+  },
+  {
+    "slug": "news-b5de2af633498ae12460",
+    "title": "Arsenal equaliser v Man City among VAR errors - Premier League panel",
+    "summary": "Arsenal's late equaliser at home to Manchester City should have been ruled out for a foul on Gianluigi Donnarumma, the KMI Panel has ruled.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-09T10:22:54.000Z"
+  },
+  {
+    "slug": "news-f2a11b9a957d6668717a",
+    "title": "Ferrari boss says controversial EV was launched in wrong colour",
+    "summary": "The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.",
+    "link": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
+    "category": "Business",
+    "source": "BBC News",
+    "publishedAt": "2026-12-09T09:57:07.000Z"
+  },
+  {
+    "slug": "news-2146639dc24d1dfb0bd1",
+    "title": "How Bellingham is building a brand beyond the game",
+    "summary": "Jude Bellingham is developing a commercial identity that is becoming almost as significant as his footballing reputation. So just how big could his brand Bellingham become?",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cqgm32d90y48o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-09T08:26:17.000Z"
+  },
+  {
+    "slug": "news-fed666d6655094ed1f3a",
+    "title": "What xG tells us about how well Premier League teams are playing",
+    "summary": "Which teams are actually playing well and who is in relegation trouble? BBC Sport examines xG in the Premier League to find out.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c8wy521e9p62o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-09T08:24:05.000Z"
+  },
+  {
+    "slug": "news-52d8cc03b5451cd2b133",
+    "title": "Joshua respects Fury but they'll never be friends - Hearn",
+    "summary": "In his BBC Sport column, promoter Eddie Hearn discusses Anthony Joshua's emotional training camp, rivalry with Tyson Fury and retirement plans.",
+    "link": "https://www.bbc.co.uk/sport/boxing/articles/c50md2vg8wd2o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-09T08:17:28.000Z"
+  },
+  {
+    "slug": "news-3854286934d68ccf9291",
+    "title": "Search for Townsend's successor under way, says SRU",
+    "summary": "Scottish Rugby performance director David Nucifora talks Gregor Townsend's successor as head coach, player pathways and finding more Test-match animals.",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c5lykplp4kr0o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-09T08:01:12.000Z"
+  },
+  {
+    "slug": "news-63839a0fa43a4df2b109",
+    "title": "The friends who risked a house deposit on radio rights after sandpapergate",
+    "summary": "How three Australians bet a house deposit and an overheating mobile phone on a cricket series nobody else wanted in the aftermath of 'sandpapergate'.",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-09T06:34:19.000Z"
   },
   {
     "slug": "news-6f1bfabc393813c0ab44",
-    "title": "Cyber-attack shuts online operations of Australia's largest supermarket",
+    "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
     "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
     "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
     "category": "Technology",
     "source": "BBC News",
-    "publishedAt": "2026-12-09T01:50:21.000Z"
+    "publishedAt": "2026-12-09T06:25:30.000Z"
+  },
+  {
+    "slug": "news-903b3273a21cff3173d2",
+    "title": "Scotland's climate risk outpacing preparedness, advisors warn",
+    "summary": "The Climate Change Committee says progress is being made but not quickly enough to meet the growing threat.",
+    "link": "https://www.bbc.co.uk/news/articles/c3n0lw95w1z4o?at_medium=RSS&at_campaign=rss",
+    "category": "Science",
+    "source": "BBC News",
+    "publishedAt": "2026-12-09T06:04:41.000Z"
+  },
+  {
+    "slug": "news-8e959b660b7ea589a3c8",
+    "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+    "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+    "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-09T02:54:35.000Z"
   },
   {
     "slug": "news-801ab7bff6986f3816f9",
@@ -37,8 +397,8 @@
   },
   {
     "slug": "news-842ef9e7b689cf9916e0",
-    "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
-    "summary": "Nearly 19 million people will receive a small amount of free money from the government in the run-up Christmas.",
+    "title": "Are you one of the millions who will get a £10 Christmas bonus?",
+    "summary": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.",
     "link": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
     "category": "Business",
     "source": "BBC News",
@@ -72,15 +432,6 @@
     "publishedAt": "2026-12-08T23:31:09.000Z"
   },
   {
-    "slug": "news-68361ac2a332c3372bd0",
-    "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-    "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
-    "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
-    "category": "Technology",
-    "source": "BBC News",
-    "publishedAt": "2026-12-08T23:21:10.000Z"
-  },
-  {
     "slug": "news-a58120cec42c67009e11",
     "title": "Maher targets Olympics after season-ending surgery",
     "summary": "USA star Ilona Maher is confident of reaching the Olympic Games in 2028, despite having season-ending hamstring surgery.",
@@ -106,6 +457,15 @@
     "category": "Sports",
     "source": "BBC Sport",
     "publishedAt": "2026-12-08T22:14:47.000Z"
+  },
+  {
+    "slug": "news-5d84f65110d54d427dc2",
+    "title": "Grammy-winning singer James Taylor's Massachusetts home destroyed by fire",
+    "summary": "The musician was not home at the time of the blaze, according to his representatives.",
+    "link": "https://www.bbc.co.uk/news/articles/crn80p69py9no?at_medium=RSS&at_campaign=rss",
+    "category": "Culture",
+    "source": "BBC News",
+    "publishedAt": "2026-12-08T22:02:35.000Z"
   },
   {
     "slug": "news-f043a3fd6d1693aa0c1b",
@@ -142,15 +502,6 @@
     "category": "Sports",
     "source": "BBC Sport",
     "publishedAt": "2026-12-08T20:23:12.000Z"
-  },
-  {
-    "slug": "news-8e959b660b7ea589a3c8",
-    "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-    "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
-    "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-08T19:31:06.000Z"
   },
   {
     "slug": "news-e613078a766525c7f646",
@@ -244,11 +595,11 @@
   },
   {
     "slug": "news-d74c49cd6cd5b0563e5e",
-    "title": "Ethiopian athlete Gesese killed and body hidden under bed",
+    "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
     "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
     "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
+    "category": "World",
+    "source": "BBC News",
     "publishedAt": "2026-12-08T16:42:33.000Z"
   },
   {
@@ -601,6 +952,15 @@
     "category": "Sports",
     "source": "BBC Sport",
     "publishedAt": "2026-12-08T07:05:19.000Z"
+  },
+  {
+    "slug": "news-030aef7f62b4d108052d",
+    "title": "5 Live Boxing with Steve Bunce",
+    "summary": "Anthony Joshua speaks to Buncey as fight week gets under way in Cardiff.",
+    "link": "https://www.bbc.co.uk/sounds/play/p0ps0pm7?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-08T07:00:00.000Z"
   },
   {
     "slug": "news-656132c5dde6624a39b4",
@@ -1888,365 +2248,5 @@
     "category": "Science",
     "source": "BBC News",
     "publishedAt": "2026-12-06T06:29:25.000Z"
-  },
-  {
-    "slug": "news-21498ff22f6a0260d113",
-    "title": "'An extraordinary year' for UK weather ",
-    "summary": "While November was the first colder-than-average month since January, temperatures for most of the year have been much higher than normal.",
-    "link": "https://www.bbc.co.uk/news/videos/cq1md7drlrz3o?at_medium=RSS&at_campaign=rss",
-    "category": "Science",
-    "source": "BBC News",
-    "publishedAt": "2026-12-06T06:25:01.000Z"
-  },
-  {
-    "slug": "news-cec605bfa20f556e5f93",
-    "title": "Why Euro 2028 draw is so complicated - and what it means for the co-hosts",
-    "summary": "The Euro 2028 qualifying draw takes place on Sunday - and it promises to be one of the most complicated there has ever been.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmx27ewxx1y5o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-06T06:23:39.000Z"
-  },
-  {
-    "slug": "news-29736c0cc5db0efa5605",
-    "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-    "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-06T03:21:21.000Z"
-  },
-  {
-    "slug": "news-50fb741a5f0be0586b4a",
-    "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
-    "summary": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
-    "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-06T02:39:16.000Z"
-  },
-  {
-    "slug": "news-6706288ddad515d334dc",
-    "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-    "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
-    "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
-    "category": "Business",
-    "source": "BBC News",
-    "publishedAt": "2026-12-06T01:04:36.000Z"
-  },
-  {
-    "slug": "news-24b1467680a609e671e6",
-    "title": "Do you need a back-up bank account? Why millions of people already have one",
-    "summary": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
-    "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
-    "category": "Business",
-    "source": "BBC News",
-    "publishedAt": "2026-12-06T00:57:49.000Z"
-  },
-  {
-    "slug": "news-f23f736f3350182f5783",
-    "title": "Barrow through to FA Cup third round after dramatic penalty shoot-out",
-    "summary": "Innes Cameron scores the decisive penalty as Barrow become the first non-league side into the FA Cup third round after a dramatic win over National League rivals Kidderminster Harriers.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/crkgvy7xvxxpo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-06T00:41:29.000Z"
-  },
-  {
-    "slug": "news-47401bf8a85b7a8b4368",
-    "title": "The Disney star who turned Eurovision setback into pop success",
-    "summary": "The singer's had a meteoric rise since almost pulling out of Junior Eurovision with illness in 2022.",
-    "link": "https://www.bbc.co.uk/news/articles/cj4gn0xwxqx9o?at_medium=RSS&at_campaign=rss",
-    "category": "Culture",
-    "source": "BBC News",
-    "publishedAt": "2026-12-06T00:19:34.000Z"
-  },
-  {
-    "slug": "news-5110b5fed4a6acf29606",
-    "title": "Did protest delay help Man Utd 'play angry' against Coventry?",
-    "summary": "Match of the Day's Joe Hart and Jermain Defoe discuss how Manchester United \"played angry\" in their 3-1 win over Coventry City, delayed after a protest at United Carrington training ground.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cjp3v223ggwxo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-05T23:55:17.000Z"
-  },
-  {
-    "slug": "news-3fb223d510267a5396c0",
-    "title": "'Main man' Calvert-Lewin finding his 'sweet spot'",
-    "summary": "Match of the Day's Jermain Defoe discusses the resurgence of Dominic Calvert-Lewin after the Leeds United striker scored twice in his side's 2-1 win over Ipswich Town.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cmvg21042n2qo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-05T23:54:53.000Z"
-  },
-  {
-    "slug": "news-9c37f5389c971cc00edb",
-    "title": "The lowest-quality title race in years? Man City and Co stumble again",
-    "summary": "Brentford 1-1 Man City: Premier League title chasing pack continue to falter",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-05T23:50:16.000Z"
-  },
-  {
-    "slug": "news-f2648a8a94bcc08e56dd",
-    "title": "Trump to face world champion Wu in UK final",
-    "summary": "Former world number one Judd Trump will play China's reigning world champion Wu Yize in an exciting UK Championship final at York Barbican on Sunday.",
-    "link": "https://www.bbc.co.uk/sport/snooker/articles/cve87wg8zgk6o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-05T23:43:37.000Z"
-  },
-  {
-    "slug": "news-05e9b670ee7a44ab2bc0",
-    "title": "The Pakistani dramas winning fans in India – despite the divide",
-    "summary": "Indian viewers are embracing Pakistani dramas, drawn by relatable stories despite growing political tensions.",
-    "link": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o?at_medium=RSS&at_campaign=rss",
-    "category": "Culture",
-    "source": "BBC News",
-    "publishedAt": "2026-12-05T23:02:49.000Z"
-  },
-  {
-    "slug": "news-6c5b40a51bc16ed653a1",
-    "title": "My senses are starting to come back - Woods",
-    "summary": "He may still be propping up the leaderboard after the third day of the Hero World Challenge in the Bahamas but Tiger Woods sees the positives.",
-    "link": "https://www.bbc.co.uk/sport/golf/articles/cmge388p13ngo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-05T22:59:05.000Z"
-  },
-  {
-    "slug": "news-48e074b2ed4502f3b180",
-    "title": "Watch: What we know about attack on Pakistan mine",
-    "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
-    "link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-05T22:59:01.000Z"
-  },
-  {
-    "slug": "news-044a0095a0aa83ee805d",
-    "title": "Chaos, confusion and a game that nearly didn't happen",
-    "summary": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-05T22:58:35.000Z"
-  },
-  {
-    "slug": "news-566172fc227204564bd0",
-    "title": "Stand-in Kopylov beats Adesanya with two days' notice",
-    "summary": "Roman Kopylov beats former middleweight champion Israel Adesanya after two days' notice by unanimous decision at UFC Saudi Arabia.",
-    "link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/cq99ejkkm1y9o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-05T22:48:44.000Z"
-  },
-  {
-    "slug": "news-f5908a444a3614e9652b",
-    "title": "Forest and Brighton both miss chances in goalless draw",
-    "summary": "Nottingham Forest and Brighton pick up a point each after a goalless draw at the City Ground in the Premier League.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/c9p837g6pdx3o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-05T22:46:33.000Z"
-  },
-  {
-    "slug": "news-7b58276a653200ebbc10",
-    "title": "Calvert-Lewin double sees Leeds overcome Ipswich",
-    "summary": "Dominic Calvert-Lewin scores twice including an added-time winner as Leeds beat Ipswich 2-1 at Elland Road.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cmewv8e0794ko?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-05T22:46:16.000Z"
-  },
-  {
-    "slug": "news-948c6aded61554e5e3f7",
-    "title": "Hull end Bournemouth's unbeaten run with ruthless away victory",
-    "summary": "Hull end Bournemouth's 12-game unbeaten run with a goal in each half to win 2-0 at the Vitality Stadium.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/c64gn31kq0ywo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-05T22:45:46.000Z"
-  },
-  {
-    "slug": "news-17598ee04b88deaa0501",
-    "title": "Villa fight back from three goals down to earn draw against Palace",
-    "summary": "Aston Villa produce a stunning recovery from 3-0 down with 11 minutes left to salvage a point against Crystal Palace.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/c68081zp1x78o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-05T22:45:26.000Z"
-  },
-  {
-    "slug": "news-92b854f8463043f149bf",
-    "title": "Chelsea impress in victory over 10-man Liverpool ",
-    "summary": "Chelsea register successive Premier League wins for the first time since mid-October after cruising to a 3-0 win over 10-man Liverpool at Stamford Bridge.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cwp802gmzl7qo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-05T22:45:10.000Z"
-  },
-  {
-    "slug": "news-685c6cc876b01772c8f4",
-    "title": "Brentford's Igor Thiago snatches late equaliser against Man City ",
-    "summary": "A 88th-minute equaliser from Brentford striker Igor Thiago prevents Manchester City from moving within a point of Premier League leaders Arsenal.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/c9kgmkj574rxo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-05T22:39:11.000Z"
-  },
-  {
-    "slug": "news-41467d69f8e1803eadc1",
-    "title": "Man Utd claim first win under Pochettino against Coventry",
-    "summary": "Manchester United secure their first Premier League win since August with a decisive 3-1 win against Coventry. Kick-off was delayed by 95 minutes due to an earlier fan protest.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/c933g8x5jxmzo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-05T22:31:04.000Z"
-  },
-  {
-    "slug": "news-614c713413ae8f1adc2f",
-    "title": "Anderson shines as Igor Thiago gets reward - player ratings for Brentford v Man City",
-    "summary": "How Brentford and Manchester City's players rated in their 1-1 Premier League draw.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cm2kl89ge30eo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-05T21:58:18.000Z"
-  },
-  {
-    "slug": "news-67aae72da5710e8a6687",
-    "title": "Foden future uncertain at Man City - Sunday's gossip",
-    "summary": "Phil Foden faces a battle for his Manchester City future, AC Milan want Manchester United captain Bruno Fernandes, a number of Premier League clubs are keen on Jobe Bellingham, plus more.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cqjd79y8rkd0o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-05T21:55:54.000Z"
-  },
-  {
-    "slug": "news-b957c5cd42e58a3e0c5c",
-    "title": "US military executes Fort Hood attacker by firing squad",
-    "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-    "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-05T21:48:29.000Z"
-  },
-  {
-    "slug": "news-96345447d4b1c3cf9941",
-    "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-    "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
-    "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
-    "category": "Technology",
-    "source": "BBC News",
-    "publishedAt": "2026-12-05T20:56:26.000Z"
-  },
-  {
-    "slug": "news-2e96244ecf15393b5307",
-    "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-    "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
-    "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-05T20:46:13.000Z"
-  },
-  {
-    "slug": "news-70319a1dcacaf356688c",
-    "title": "'People wrote me off' - critics fuel Calvert-Lewin's Leeds revival",
-    "summary": "When Dominic Calvert-Lewin arrived at Elland Road in August 2025, few could have imagined that he would transform Leeds' fortunes or earn an England recall.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c5y4jwxkmr74o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-05T20:32:02.000Z"
-  },
-  {
-    "slug": "news-490c6a84423e175ffe1c",
-    "title": "Stalwarts McGregor & Forrest 'massive' for Celtic - but where is Hassan?",
-    "summary": "Celtic manager Martin O'Neill hails the influence of club stalwarts James Forrest and Callum McGregor after both score in Saturday's comprehensive 5-1 win over St Johnstone.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c6zjr1mw81rjo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-05T20:17:11.000Z"
-  },
-  {
-    "slug": "news-cf5f323ff80d2cc8c67e",
-    "title": "Greece tax site temporarily taken offline over cyber-attack",
-    "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
-    "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-05T20:16:36.000Z"
-  },
-  {
-    "slug": "news-35df342bd4e402b7b8b5",
-    "title": "Leicester put five past non-league Dover to reach third round",
-    "summary": "Emil Riis and Caleb Okoli both score twice as Leicester beat non-league Dover Athletic 5-0 to reach the third round of the FA Cup.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cqd01y9j92xno?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-05T20:10:12.000Z"
-  },
-  {
-    "slug": "news-90e449722b1e0d7cf4de",
-    "title": "Pochettino credits players after 'tough' day",
-    "summary": "Manchester United head coach Mauricio Pochettino is full of praise for his players following their 3-1 win over Coventry at Old Trafford, his first win since taking the job.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/crd61wdp85njo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-05T19:40:41.000Z"
-  },
-  {
-    "slug": "news-8a8174873c4b72462cb3",
-    "title": "Wiegman building England 2.0 as World Cup beckons",
-    "summary": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
-    "link": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-05T19:31:15.000Z"
-  },
-  {
-    "slug": "news-796a49dbbd7043446f0b",
-    "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-    "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-05T19:04:15.000Z"
-  },
-  {
-    "slug": "news-aca18c82d4e596387d6a",
-    "title": "Hezbollah says it is launching political campaign to defend its existence",
-    "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
-    "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-05T18:55:01.000Z"
-  },
-  {
-    "slug": "news-55254340aa6ed3001a24",
-    "title": "Frank stunned as Palace suffer late heartbreak twice in four days ",
-    "summary": "Bottom-placed Crystal Palace have twice led in stoppage time in the past few days only to not see out a win.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cm5y1gl3n5e4o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-05T18:48:04.000Z"
-  },
-  {
-    "slug": "news-9a146e961b1cc5f92462",
-    "title": "York put six past Carlisle to reach third round",
-    "summary": "York thrash Carlisle 6-2 in the second round of the FA Cup with the goals coming from six different goalscorers.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cq3dgmj5gdxyo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-05T18:31:23.000Z"
-  },
-  {
-    "slug": "news-84a42cbb322955ac40d9",
-    "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
-    "summary": "Lewis Hamilton says he is \"ecstatic\" to see Isack Hadjar take his first pole position in F1 at the season-closing Abu Dhabi Grand Prix.",
-    "link": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-05T18:09:12.000Z"
   }
 ]
