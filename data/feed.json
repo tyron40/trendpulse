@@ -1,12 +1,498 @@
 [
   {
+    "slug": "news-965922785f88724e1a57",
+    "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+    "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+    "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-12T01:25:30.000Z"
+  },
+  {
+    "slug": "news-6109d41a8463c3e4acf4",
+    "title": "Cordina ends year with win on Fury-Joshua undercard",
+    "summary": "Former super-featherweight world champion Joe Cordina was given the win by all three judges to see off dangerous Mexican Mauricio Lara.",
+    "link": "https://www.bbc.co.uk/sport/boxing/articles/cqe87kx374ywo?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-12T01:05:07.000Z"
+  },
+  {
+    "slug": "news-eea4f001a98d24cd1045",
+    "title": "Tech Now",
+    "summary": "Adrienne Murray is in Finland to see how tech is helping reindeer herders.",
+    "link": "https://www.bbc.co.uk/iplayer/episode/m0035nh5?at_medium=RSS&at_campaign=rss",
+    "category": "Technology",
+    "source": "BBC News",
+    "publishedAt": "2026-12-12T01:00:00.000Z"
+  },
+  {
+    "slug": "news-d3d12ce9908fa365c220",
+    "title": "Ryanair reports data breach, affecting half a million passengers",
+    "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+    "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+    "category": "Business",
+    "source": "BBC News",
+    "publishedAt": "2026-12-12T00:28:04.000Z"
+  },
+  {
+    "slug": "news-78db24791c00de4a9fcd",
+    "title": "What time are the ringwalks? All you need to know about Fury v Joshua",
+    "summary": "All you need to know about the WBA 'super' heavyweight world-title fight between Tyson Fury and Anthony Joshua in Cardiff.",
+    "link": "https://www.bbc.co.uk/sport/boxing/articles/c83vg55exrgxo?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-11T23:38:52.000Z"
+  },
+  {
+    "slug": "news-1edf4b97a90c20e11ffd",
+    "title": "Rare bats get £260k home renovation to protect species",
+    "summary": "A stone building and an old cottage are being renovated to make them better homes for rare bats.",
+    "link": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
+    "category": "Science",
+    "source": "BBC News",
+    "publishedAt": "2026-12-11T23:01:13.000Z"
+  },
+  {
+    "slug": "news-c1fcb7b913b9a1f09c60",
+    "title": "Littler sweeps past Kist to start Worlds title defence",
+    "summary": "Luke Littler starts his PDC World Championship title defence with a comfortable 3-0 victory over Christian Kist.",
+    "link": "https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-11T22:52:14.000Z"
+  },
+  {
+    "slug": "news-72478cf7fc76db5015f5",
+    "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+    "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+    "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-11T22:21:56.000Z"
+  },
+  {
+    "slug": "news-50366b7f7c561a56dc84",
+    "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+    "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+    "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-11T22:08:16.000Z"
+  },
+  {
+    "slug": "news-93c08a599d2df727d227",
+    "title": "Former France and Spurs keeper Lloris retires at 39",
+    "summary": "Former France and Tottenham goalkeeper Hugo Lloris announces his retirement from playing aged 39.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cq9vw4n2g01po?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-11T22:03:32.000Z"
+  },
+  {
+    "slug": "news-0c2c22903b736029624e",
+    "title": "Northampton seize victory at Stade in Champions Cup",
+    "summary": "Northampton close in on the knockout stages of the Champions Cup as young guns Archie McParland and James Pater shine in a hard-fought victory away to Stade Francais in Paris.",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cry495gz4ldgo?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-11T22:01:45.000Z"
+  },
+  {
+    "slug": "news-db5651fbbb87bfeecc5a",
+    "title": "Hiddleston hat-trick helps Glasgow to Champions Cup win over Pau",
+    "summary": "Gregor Hiddleston grabs a hat-trick of tries as Glasgow Warriors secure a bonus-point win over French Top 14 leaders Pau in the Champions Cup.",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cj3vg0k763veo?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-11T22:01:36.000Z"
+  },
+  {
+    "slug": "news-d37307f71a2ad6b0dce7",
+    "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+    "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+    "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+    "category": "Business",
+    "source": "BBC News",
+    "publishedAt": "2026-12-11T21:49:15.000Z"
+  },
+  {
+    "slug": "news-85414d562d98537b7965",
+    "title": "Burnham releases list of 54 events showing dealings with Manchester City",
+    "summary": "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\".",
+    "link": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-11T21:30:04.000Z"
+  },
+  {
     "slug": "news-e59bede90fe8c00e9c5e",
-    "title": "Government investigating breach appearing to expose royals and ex-PMs' passports",
-    "summary": "The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex.",
+    "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+    "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
     "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
     "category": "Technology",
     "source": "BBC News",
-    "publishedAt": "2026-12-11T05:24:33.000Z"
+    "publishedAt": "2026-12-11T20:56:01.000Z"
+  },
+  {
+    "slug": "news-85024c81ba6c85be15f2",
+    "title": "Man City auditor investigated by finance regulator",
+    "summary": "The auditors of Manchester City's accounts during the period the club was found guilty of breaching Premier League financial rules is under investigation by a financial regulator.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm93r5p34ld0o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-11T20:17:01.000Z"
+  },
+  {
+    "slug": "news-801e61d3358db9db4ce9",
+    "title": "Eritreans flee to the mountains as military call-up intensifies",
+    "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+    "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-11T18:56:18.000Z"
+  },
+  {
+    "slug": "news-faf54a5a7bffa13fd6d0",
+    "title": "First look at Ruth Jones and Steve Speirs comedy '35 years in the making'",
+    "summary": "BBC comedy Better Later follows two unlikely friends as they navigate life and \"dodgy knees\".",
+    "link": "https://www.bbc.co.uk/news/articles/crpdwp031jn5o?at_medium=RSS&at_campaign=rss",
+    "category": "Culture",
+    "source": "BBC News",
+    "publishedAt": "2026-12-11T18:08:17.000Z"
+  },
+  {
+    "slug": "news-080453832d9fe739a480",
+    "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
+    "summary": "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-11T17:44:45.000Z"
+  },
+  {
+    "slug": "news-f4c07018080d5f5aed47",
+    "title": "Duckett relishing 'fresh start' post Bazball",
+    "summary": "England opener Ben Duckett is relishing a \"fresh start\" under new coach Stephen Fleming after acknowledging the Test side needed to evolve from the Bazball era.",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cx7v2yv2gy1no?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-11T17:38:04.000Z"
+  },
+  {
+    "slug": "news-88df4e14ba9fefb445e9",
+    "title": "Eamonn Holmes death like losing a member of my family, says Hunniford",
+    "summary": "The 67-year-old, who died on Thursday, was recovering from a stroke he had suffered in April 2026.",
+    "link": "https://www.bbc.co.uk/news/articles/cmn0d778rdxro?at_medium=RSS&at_campaign=rss",
+    "category": "Culture",
+    "source": "BBC News",
+    "publishedAt": "2026-12-11T17:07:37.000Z"
+  },
+  {
+    "slug": "news-e9df9a9f1c7e4de2be7c",
+    "title": "Will there be clear skies for the peak of the Geminid meteor shower? ",
+    "summary": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?",
+    "link": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+    "category": "Science",
+    "source": "BBC News",
+    "publishedAt": "2026-12-11T17:06:23.000Z"
+  },
+  {
+    "slug": "news-000e27fe00d2d32fddb3",
+    "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+    "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+    "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-11T17:03:26.000Z"
+  },
+  {
+    "slug": "news-ebb0b08819625cea716c",
+    "title": "Rosenior, a Paris derby and the Ligue 1 title race",
+    "summary": "Liam Rosenior takes his Paris FC side across the road to rivals PSG on Saturday with both sides having eyes on the Ligue 1 title.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c90k62lerp8ko?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-11T16:57:15.000Z"
+  },
+  {
+    "slug": "news-28783647db167f0290eb",
+    "title": "What to know about the new US ban on popular hemp products",
+    "summary": "Gummies, drinks and vapes will be taken off shelves across the country as a new hemp ban comes into effect.",
+    "link": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-11T16:54:17.000Z"
+  },
+  {
+    "slug": "news-959640d6ed961b098025",
+    "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+    "summary": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
+    "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-11T16:43:48.000Z"
+  },
+  {
+    "slug": "news-b906a594ffe5e0f23c65",
+    "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+    "summary": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game.",
+    "link": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
+    "category": "Technology",
+    "source": "BBC News",
+    "publishedAt": "2026-12-11T16:21:44.000Z"
+  },
+  {
+    "slug": "news-2710b95a935c4f73029c",
+    "title": "Man Utd in 'a race to believe' - Pochettino",
+    "summary": "Manchester United head coach Mauricio Pochettino says he needs results to make his players believe in his methods.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmly797zdpy9o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-11T16:19:28.000Z"
+  },
+  {
+    "slug": "news-c1722b12c9f656b276b0",
+    "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+    "summary": "Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT.",
+    "link": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
+    "category": "Technology",
+    "source": "BBC News",
+    "publishedAt": "2026-12-11T16:02:35.000Z"
+  },
+  {
+    "slug": "news-22b4d08831381e06b69f",
+    "title": "Coventry to file report over Man Utd delay",
+    "summary": "Coventry intend to submit a report to the Premier League over the delayed kick-off in last Saturday's match against Manchester United.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-11T15:59:58.000Z"
+  },
+  {
+    "slug": "news-35284842b33da97c95fa",
+    "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+    "summary": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
+    "link": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-11T15:11:21.000Z"
+  },
+  {
+    "slug": "news-445d77e783a266308017",
+    "title": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
+    "summary": "The song's lyrics sparked fevered speculation, but McLean did reveal their secrets several years ago.",
+    "link": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
+    "category": "Culture",
+    "source": "BBC News",
+    "publishedAt": "2026-12-11T14:55:06.000Z"
+  },
+  {
+    "slug": "news-dfedc909c9b742387930",
+    "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+    "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+    "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+    "category": "Business",
+    "source": "BBC News",
+    "publishedAt": "2026-12-11T13:53:36.000Z"
+  },
+  {
+    "slug": "news-1a60548a624e68baa498",
+    "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+    "summary": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
+    "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+    "category": "Business",
+    "source": "BBC News",
+    "publishedAt": "2026-12-11T13:47:05.000Z"
+  },
+  {
+    "slug": "news-a1a3354677f62343112c",
+    "title": "NHS contract with Palantir to cost three times original estimate",
+    "summary": "The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m.",
+    "link": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
+    "category": "Business",
+    "source": "BBC News",
+    "publishedAt": "2026-12-11T13:44:53.000Z"
+  },
+  {
+    "slug": "news-3072230197a392c57547",
+    "title": "Hundreds of head-injury claims thrown out of landmark rugby court case",
+    "summary": "More than 500 claims against rugby authorities for compensation for head injuries have been thrown out of a landmark case.",
+    "link": "https://www.bbc.co.uk/sport/articles/c699e2zm99ryo?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-11T12:58:42.000Z"
+  },
+  {
+    "slug": "news-4cbea65798a59885d5f9",
+    "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+    "summary": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.",
+    "link": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-11T12:32:25.000Z"
+  },
+  {
+    "slug": "news-1404fd2528955dc1cd99",
+    "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+    "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+    "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-11T11:40:39.000Z"
+  },
+  {
+    "slug": "news-c933a2533a49210957ed",
+    "title": "Unpublished John le Carré Smiley novel discovered",
+    "summary": "The End of the Line was uncovered at the University of Oxford's Bodleian Libraries by an academic.",
+    "link": "https://www.bbc.co.uk/news/articles/cm93r2v42xd6o?at_medium=RSS&at_campaign=rss",
+    "category": "Culture",
+    "source": "BBC News",
+    "publishedAt": "2026-12-11T11:38:48.000Z"
+  },
+  {
+    "slug": "news-53b1e2d87ee21bc4123f",
+    "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+    "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+    "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+    "category": "Business",
+    "source": "BBC News",
+    "publishedAt": "2026-12-11T11:15:53.000Z"
+  },
+  {
+    "slug": "news-964aeea99a4008c2bccf",
+    "title": "Clash over Beast Games filming new series in Rome's Colosseum",
+    "summary": "YouTuber MrBeast's latest game show will see participants compete in the ancient Roman amphitheatre.",
+    "link": "https://www.bbc.co.uk/news/articles/cqn0d7njnw0jo?at_medium=RSS&at_campaign=rss",
+    "category": "Culture",
+    "source": "BBC News",
+    "publishedAt": "2026-12-11T11:14:21.000Z"
+  },
+  {
+    "slug": "news-3b614b1991c188c4ae92",
+    "title": "Vikings' defence stifles Patriots to secure 10-9 win",
+    "summary": "Watch the highlights as the Minnesota Vikings' defensive effort secures a narrow 10–9 win at the New England Patriots in the NFL.",
+    "link": "https://www.bbc.co.uk/sport/videos/c3n0lv7d4l98o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-11T11:00:14.000Z"
+  },
+  {
+    "slug": "news-90cfd2bf13f19509d22a",
+    "title": "Hearn predicts 'biggest audience ever seen in boxing' for Fury-AJ",
+    "summary": "Anthony Joshua's promoter Eddie Hearn sits down with BBC sports editor Dan Roan before the highly awaited fight between Tyson Fury and Anthony Joshua.",
+    "link": "https://www.bbc.co.uk/sport/boxing/videos/c680824p1xvpo?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-11T10:37:54.000Z"
+  },
+  {
+    "slug": "news-0ce2ec645c041ea8e4bf",
+    "title": "UK economy stalls in October but overall growth robust",
+    "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
+    "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+    "category": "Business",
+    "source": "BBC News",
+    "publishedAt": "2026-12-11T10:07:51.000Z"
+  },
+  {
+    "slug": "news-7ed2099f142027037d0a",
+    "title": "207? 77? 42? Calculating how many points Man City could be deducted",
+    "summary": "What kind of punishment could Man City face if their appeal against breaches of profit and sustainability rules fails?",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-11T09:48:36.000Z"
+  },
+  {
+    "slug": "news-d3851b98103ed3094b41",
+    "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+    "summary": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
+    "link": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-11T09:45:23.000Z"
+  },
+  {
+    "slug": "news-45298932fe9702ac5501",
+    "title": "GTA 6 sweeps 2026 Game Awards... and Lady Gaga makes a surprise appearance",
+    "summary": "Rockstar Games' masterpiece wins a host of prizes at the ceremony in LA, as big reveals are made.",
+    "link": "https://www.bbc.co.uk/news/articles/cwz0k2rrz3g3o?at_medium=RSS&at_campaign=rss",
+    "category": "Culture",
+    "source": "BBC News",
+    "publishedAt": "2026-12-11T09:37:02.000Z"
+  },
+  {
+    "slug": "news-90941209c55864ba1845",
+    "title": "Riverbank hero finds pulling up invasive plants 'extremely satisfying'",
+    "summary": "Nick Cheales, from Peebles, has cleared away huge swathes of Himalayan balsam along the River Tweed.",
+    "link": "https://www.bbc.co.uk/news/articles/c38x028kqwvno?at_medium=RSS&at_campaign=rss",
+    "category": "Science",
+    "source": "BBC News",
+    "publishedAt": "2026-12-11T09:28:48.000Z"
+  },
+  {
+    "slug": "news-3586d3c3d606dd43c23c",
+    "title": "The woman erasing tattoos of her ex's name after saying he coerced her into them",
+    "summary": "Joke is in the process of removing around 250 tattoos, which she says were a result of coercion.",
+    "link": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-11T08:58:59.000Z"
+  },
+  {
+    "slug": "news-d43568703866cc77e04c",
+    "title": "When the world stopped for Cardiff's first Battle of Britain",
+    "summary": "Before Tyson Fury v Anthony Joshua, Cardiff was the stage for the remarkable story of Frank Bruno and Lennox Lewis' 1993 world title fight.",
+    "link": "https://www.bbc.co.uk/sport/boxing/articles/ckn9041w0q0wo?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-11T08:47:39.000Z"
+  },
+  {
+    "slug": "news-9c80450af744dc06b5cf",
+    "title": "Take That to be honoured by Brits 'in the city where it all started'",
+    "summary": "The group say they are excited to receive the honour in \"the city where it all started for us\".",
+    "link": "https://www.bbc.co.uk/news/articles/c64gnywzrgd7o?at_medium=RSS&at_campaign=rss",
+    "category": "Culture",
+    "source": "BBC News",
+    "publishedAt": "2026-12-11T08:01:12.000Z"
+  },
+  {
+    "slug": "news-21319fd9f28c925fb10e",
+    "title": "What GWR renationalisation means for passengers",
+    "summary": "GWR is returning to public ownership, but will fares, delays and overcrowding improve?",
+    "link": "https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss",
+    "category": "Business",
+    "source": "BBC News",
+    "publishedAt": "2026-12-11T06:20:05.000Z"
+  },
+  {
+    "slug": "news-620140c34558a5d25d47",
+    "title": "Will Fury v Joshua be defining fight of their careers? ",
+    "summary": "As Anthony Joshua and Tyson Fury prepare to finally meet, experts examine how the result could shape the legacy they leave behind.",
+    "link": "https://www.bbc.co.uk/sport/boxing/videos/c3wyv7e84489o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-11T06:13:04.000Z"
+  },
+  {
+    "slug": "news-6834d99f252258138410",
+    "title": "Cubans' mental health at breaking point as US blockade bites",
+    "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
+    "link": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-11T06:03:06.000Z"
+  },
+  {
+    "slug": "news-16703625cb6539df9d38",
+    "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+    "summary": "The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.",
+    "link": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
+    "category": "Science",
+    "source": "BBC News",
+    "publishedAt": "2026-12-11T06:02:24.000Z"
   },
   {
     "slug": "news-99495a53732bb454b745",
@@ -18,22 +504,13 @@
     "publishedAt": "2026-12-11T04:44:15.000Z"
   },
   {
-    "slug": "news-1404fd2528955dc1cd99",
-    "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
-    "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump.",
-    "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-11T04:22:31.000Z"
-  },
-  {
-    "slug": "news-000e27fe00d2d32fddb3",
-    "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-    "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
-    "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-11T04:17:38.000Z"
+    "slug": "news-5b85b5c192f3f8439b56",
+    "title": "Fury v Joshua - Cardiff's big fight-night history",
+    "summary": "Tyson Fury v Anthony Joshua is not the first huge fight night in Cardiff - the Welsh capital can boast more than a century of big boxing events",
+    "link": "https://www.bbc.co.uk/sport/boxing/articles/cmqx5180qpjno?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-11T04:10:44.000Z"
   },
   {
     "slug": "news-9c30a63d7baf2c358d02",
@@ -45,13 +522,13 @@
     "publishedAt": "2026-12-11T03:11:04.000Z"
   },
   {
-    "slug": "news-53b1e2d87ee21bc4123f",
-    "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-    "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-    "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+    "slug": "news-9b2c675b0fd649289d85",
+    "title": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
+    "summary": "MPs want a full investigation into claims of corruption and favouritism in procurement contracts.",
+    "link": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss",
     "category": "Business",
     "source": "BBC News",
-    "publishedAt": "2026-12-11T02:42:20.000Z"
+    "publishedAt": "2026-12-11T01:34:21.000Z"
   },
   {
     "slug": "news-22b058baff40aa02d75f",
@@ -61,6 +538,15 @@
     "category": "Culture",
     "source": "BBC News",
     "publishedAt": "2026-12-11T01:06:31.000Z"
+  },
+  {
+    "slug": "news-b4920b6b231e81163a80",
+    "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
+    "summary": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images",
+    "link": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-11T00:57:03.000Z"
   },
   {
     "slug": "news-4522dd864b822d3e7f16",
@@ -100,7 +586,7 @@
   },
   {
     "slug": "news-97eca2b4e87b990845f6",
-    "title": "Should you always go to work socials?",
+    "title": "From Christmas parties to leaving dos: Should you always go to work socials?",
     "summary": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.",
     "link": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
     "category": "Business",
@@ -117,17 +603,8 @@
     "publishedAt": "2026-12-11T00:00:39.000Z"
   },
   {
-    "slug": "news-1a60548a624e68baa498",
-    "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-    "summary": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
-    "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-    "category": "Business",
-    "source": "BBC News",
-    "publishedAt": "2026-12-11T00:00:21.000Z"
-  },
-  {
     "slug": "news-a17d3310256ec73a814a",
-    "title": "Could Fury-AJ superfight signal new era for boxing?",
+    "title": "What Fury-AJ superfight tells us about future of boxing",
     "summary": "The fight between Tyson Fury and Anthony Joshua is being billed as British boxing's biggest in a generation. BBC sports editor Dan Roan speaks to key figures involved and looks at the forces at play.",
     "link": "https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo?at_medium=RSS&at_campaign=rss",
     "category": "Sports",
@@ -189,6 +666,24 @@
     "publishedAt": "2026-12-10T22:25:55.000Z"
   },
   {
+    "slug": "news-5826dd277e5b5c59a55e",
+    "title": "Men posing as hockey players for US visas admit never playing hockey, Pakistan police say",
+    "summary": "Police in Pakistan have arrested six men who they said posed as part of a hockey team to travel to the US but were rumbled after revealing they knew little about the sport.",
+    "link": "https://www.bbc.co.uk/news/articles/cmwy50qyqydzo?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-10T22:23:13.000Z"
+  },
+  {
+    "slug": "news-fdb17a1032126aea53fd",
+    "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+    "summary": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
+    "link": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-10T22:12:55.000Z"
+  },
+  {
     "slug": "news-cd86aad9443b0b620748",
     "title": "Will Celtic take Europa League chance after another late winner?",
     "summary": "After another dramatic Europa League away win, Celtic give themselves a chance to progress - but will they take it?",
@@ -234,6 +729,15 @@
     "publishedAt": "2026-12-10T19:57:46.000Z"
   },
   {
+    "slug": "news-aa34628d7840f8b12eda",
+    "title": "Construction jobs shielded as visa rules tightened further",
+    "summary": "It will become harder to hire workers in 32 roles but jobs linked to construction are spared major changes.",
+    "link": "https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss",
+    "category": "Business",
+    "source": "BBC News",
+    "publishedAt": "2026-12-10T19:49:11.000Z"
+  },
+  {
     "slug": "news-47012cb6681a5784e77a",
     "title": "AI firms want Australia to change copyright laws - artists are crying foul",
     "summary": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
@@ -268,6 +772,15 @@
     "category": "Sports",
     "source": "BBC Sport",
     "publishedAt": "2026-12-10T19:00:21.000Z"
+  },
+  {
+    "slug": "news-38ff8f972a1dc87d361a",
+    "title": "President Trump is now an FBI Special Agent. What does that mean?",
+    "summary": "The BBC's Bernd Debusmann explains why the US president's new badge might be real - but the powers are not.",
+    "link": "https://www.bbc.co.uk/news/videos/c61k9yw283veo?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-10T18:59:39.000Z"
   },
   {
     "slug": "news-59b8cfc32984a4abda74",
@@ -1735,518 +2248,5 @@
     "category": "Sports",
     "source": "BBC Sport",
     "publishedAt": "2026-12-08T10:59:46.000Z"
-  },
-  {
-    "slug": "news-20403eadfa8a24f82e2b",
-    "title": "Fury wary of flu but predicts 'early night' against Joshua",
-    "summary": "Tyson Fury says he will need just one round to work out how to approach his fight with Anthony Joshua and is expecting an \"early night\" against his British heavyweight rival.",
-    "link": "https://www.bbc.co.uk/sport/boxing/articles/cjn50pww5qvzo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-08T10:52:05.000Z"
-  },
-  {
-    "slug": "news-631f27948b6f7b7a1238",
-    "title": "'I felt like a rotten potato' - Crowley on injury",
-    "summary": "Ireland and Munster fly-half Jack Crowley says there is no concrete timeline for his return to action and admits to feeling like a \"rotten potato\" while recovering from an unusual injury over the summer.",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cq36grz0z189o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-08T10:37:54.000Z"
-  },
-  {
-    "slug": "news-881b34dbb26390037fc2",
-    "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-    "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
-    "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-    "category": "Business",
-    "source": "BBC News",
-    "publishedAt": "2026-12-08T10:17:17.000Z"
-  },
-  {
-    "slug": "news-c60445c896fe722ad0fe",
-    "title": "Seven key questions about the UK's social media ban for under-16s ",
-    "summary": "When will the social media ban come in, what's included, how will age checks work and other questions answered.",
-    "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
-    "category": "Technology",
-    "source": "BBC News",
-    "publishedAt": "2026-12-08T09:59:39.000Z"
-  },
-  {
-    "slug": "news-d3ab70f9e70e0c71cb61",
-    "title": "Kenya court declares $2.5bn US health deal unconstitutional",
-    "summary": "The court found the Kenyan government in breach of public participation and data protection rules.",
-    "link": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-08T09:21:13.000Z"
-  },
-  {
-    "slug": "news-269aab2268cd9875f967",
-    "title": "NewJeans to return as duo after bruising battle with record label",
-    "summary": "Only two of the original five members will release a new album as NewJeans, the record label Ador said.",
-    "link": "https://www.bbc.co.uk/news/articles/cmq5vpdw4ne9o?at_medium=RSS&at_campaign=rss",
-    "category": "Culture",
-    "source": "BBC News",
-    "publishedAt": "2026-12-08T09:07:06.000Z"
-  },
-  {
-    "slug": "news-1b2a49b9b87bdb8a3a20",
-    "title": "Watch: Rangers go top by beating Hibs amid controversy",
-    "summary": "Watch highlights and analysis on Sportscene as Rangers go back to the top of the Scottish Premiership with a controversial 2-1 win away to Hibernian.",
-    "link": "https://www.bbc.co.uk/sport/videos/c6gm3pg2n80ro?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-08T09:04:50.000Z"
-  },
-  {
-    "slug": "news-ff1d22b157083b407803",
-    "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
-    "summary": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
-    "link": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-08T08:53:27.000Z"
-  },
-  {
-    "slug": "news-2c8454c7818875aae7ef",
-    "title": "MPs approve £450m towards Universal UK construction",
-    "summary": "The money will go to the developers once the Bedfordshire theme park opens, the government says.",
-    "link": "https://www.bbc.co.uk/news/articles/cm98xr4gp332o?at_medium=RSS&at_campaign=rss",
-    "category": "Culture",
-    "source": "BBC News",
-    "publishedAt": "2026-12-08T08:40:27.000Z"
-  },
-  {
-    "slug": "news-487076f239a7e744f6b1",
-    "title": "Speed merchant Mbaye only getting started at Villa",
-    "summary": "Ibrahim Mbaye has given Aston Villa a tantalising glimpse into the future, but will he be the difference against his former club Paris St-Germain in the Champions League on Tuesday?",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c68x0711jdylo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-08T08:22:28.000Z"
-  },
-  {
-    "slug": "news-96f41a6e50302f7d5a4b",
-    "title": "Arsenal midfielder Rice commits to new long-term contract ",
-    "summary": "Arsenal midfielder Declan Rice signs a new long-term contract which commits him to the club until 2031.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-08T08:11:06.000Z"
-  },
-  {
-    "slug": "news-55806e321866746145e9",
-    "title": "Zimbabwe brings home remains of 12 ancestors from UK ",
-    "summary": "Officials are examining historic records and consulting traditional leaders to identify the remains.",
-    "link": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-08T08:09:19.000Z"
-  },
-  {
-    "slug": "news-4ff75b2068f08408afb7",
-    "title": "'Fury's biggest fight was overcoming his demons' - Warren",
-    "summary": "In his BBC Sport column, promoter Frank Warren reflects on his journey with Tyson Fury - from his 2018 comeback to his long-awaited fight with Anthony Joshua.",
-    "link": "https://www.bbc.co.uk/sport/boxing/articles/c51k9vvdj98mo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-08T08:04:51.000Z"
-  },
-  {
-    "slug": "news-4d3297ecc89510969fbe",
-    "title": "Trump given NBA championship ring by Knicks owner",
-    "summary": "New York Knicks owner James Dolan gives US President Donald Trump an NBA championship ring after a report that the team's players chose to skip a White House visit.",
-    "link": "https://www.bbc.co.uk/sport/basketball/articles/cm4gn0qwzj71o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-08T07:54:44.000Z"
-  },
-  {
-    "slug": "news-7c25cda75cfe4b9178d2",
-    "title": "Messi considering future 'year by year'",
-    "summary": "Lionel Messi says he will make a decision on his retirement on a \"year by year\" basis as he seeks to rediscover his love of the game following \"six very difficult months\".",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c6rrgpldlqk9o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-08T07:22:25.000Z"
-  },
-  {
-    "slug": "news-d1aad01c31755c22428d",
-    "title": "Years of internet beef, now it's about to get real - Joshua",
-    "summary": "Anthony Joshua tells BBC Sport that after years of internet beef with Tyson Fury, things are \"about to get real\" as they enter fight week for their highly anticipated bout in Cardiff on Friday night.",
-    "link": "https://www.bbc.co.uk/sport/boxing/videos/cm3rg3y2e7l2o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-08T07:05:19.000Z"
-  },
-  {
-    "slug": "news-030aef7f62b4d108052d",
-    "title": "5 Live Boxing with Steve Bunce",
-    "summary": "Anthony Joshua speaks to Buncey as fight week gets under way in Cardiff.",
-    "link": "https://www.bbc.co.uk/sounds/play/p0ps0pm7?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-08T07:00:00.000Z"
-  },
-  {
-    "slug": "news-656132c5dde6624a39b4",
-    "title": "Pochettino's attacking tactics need time but early signs impressive",
-    "summary": "Manchester United's Premier League win against Coventry was their best performance under Mauricio Pochettino - so what did he do differently?",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cwj3k78d4pepo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-08T06:50:32.000Z"
-  },
-  {
-    "slug": "news-9ed5b25b75456326621e",
-    "title": "Vote for your Sports Personality Team of the Year",
-    "summary": "Arsenal men, Mercedes F1 and Europe's Solheim Cup team are shortlisted for the BBC Sports Personality Team of the Year award.",
-    "link": "https://www.bbc.co.uk/sport/articles/ckge3x8yzd27o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-08T06:30:23.000Z"
-  },
-  {
-    "slug": "news-53451ca6c128e114e381",
-    "title": "Rooney's brand could 'skyrocket' after I'm a Celebrity",
-    "summary": "Former Manchester United and England captain Wayne Rooney has enjoyed a renaissance this year - including a successful appearance on I'm a Celebrity... Get Me Out of Here!",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cm0l3ej0g6jko?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-08T06:21:47.000Z"
-  },
-  {
-    "slug": "news-7862fde277de4e28cb1c",
-    "title": "Fury v Joshua - who wins at their best?",
-    "summary": "The fight many believe should have happened years earlier never came at the perfect moment. Who would have won if it had?",
-    "link": "https://www.bbc.co.uk/sport/boxing/videos/cqlye1jk2v2lo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-08T06:16:15.000Z"
-  },
-  {
-    "slug": "news-cc014b198b2cabada146",
-    "title": "Two years after Assad, optimism gives way to realism in Syria",
-    "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
-    "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-08T05:53:15.000Z"
-  },
-  {
-    "slug": "news-a02694a2cf6029766e3e",
-    "title": "North Koreans told to use app to donate for warships",
-    "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
-    "link": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-08T04:19:33.000Z"
-  },
-  {
-    "slug": "news-b20710ea71e8e4d3bf50",
-    "title": "Can Nigeria's opposition unite to stop Tinubu from winning a second term?",
-    "summary": "The biggest obstacle facing the opposition coalition is deciding which candidate should emerge as its flagbearer.",
-    "link": "https://www.bbc.co.uk/news/articles/cr4gn871pj57o?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-08T02:51:57.000Z"
-  },
-  {
-    "slug": "news-26f9b47b6ddfb4a57187",
-    "title": "Indigenous deaths in custody jump to record level in Australia",
-    "summary": "Overall deaths in custody jumped by 30 per cent to 147, the highest number since records began in 1979-80.",
-    "link": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-08T02:28:45.000Z"
-  },
-  {
-    "slug": "news-24c743fc6882a79877ed",
-    "title": "Moment French billionaire is slapped in the face as he arrives at court",
-    "summary": "French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.",
-    "link": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
-    "category": "Business",
-    "source": "BBC News",
-    "publishedAt": "2026-12-08T02:05:35.000Z"
-  },
-  {
-    "slug": "news-c5a43e19f40913816c39",
-    "title": "More than 10,000 homes built on flood-risk land this year",
-    "summary": "Thousands of new homes have been built on flood zones this year, analysis by Ordnance Survey finds.",
-    "link": "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo?at_medium=RSS&at_campaign=rss",
-    "category": "Business",
-    "source": "BBC News",
-    "publishedAt": "2026-12-08T01:30:12.000Z"
-  },
-  {
-    "slug": "news-ce7837f3b32f71410599",
-    "title": "How Selena Gomez fell in love with London while filming Only Murders",
-    "summary": "The US actress - as well as Steve Martin and Martin Short - speak to the BBC about filming Only Murders in the Building during a London heatwave.",
-    "link": "https://www.bbc.co.uk/news/articles/cm174v8q74dqo?at_medium=RSS&at_campaign=rss",
-    "category": "Culture",
-    "source": "BBC News",
-    "publishedAt": "2026-12-08T01:05:23.000Z"
-  },
-  {
-    "slug": "news-05d59e07c9a79a373906",
-    "title": "The best goals from round two of the FA Cup",
-    "summary": "Watch the best goals from round two of the FA Cup.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cw0740zv05x4o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-07T23:59:39.000Z"
-  },
-  {
-    "slug": "news-1c3a37203d37bf0e92db",
-    "title": "VAR dominates narrative in cup final dress rehearsal",
-    "summary": "All eyes were on the big calls at Easter Road as Rangers edged Hibernian in the Scottish League Cup final dry run.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cwj3k76xrgzno?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-07T23:37:34.000Z"
-  },
-  {
-    "slug": "news-fcfa2a02fa25c18480ae",
-    "title": "Stars of Avengers: Doomsday keep it spoiler-free at UK fan event",
-    "summary": "Florence Pugh, Robert Downey Jr and Pedro Pascal were among the stars staying tight-lipped on the \"black carpet\".",
-    "link": "https://www.bbc.co.uk/news/articles/cqy4j193jz18o?at_medium=RSS&at_campaign=rss",
-    "category": "Culture",
-    "source": "BBC News",
-    "publishedAt": "2026-12-07T23:30:17.000Z"
-  },
-  {
-    "slug": "news-635c6ea5b91c4fb2fd80",
-    "title": "Notts County hold off Guiseley fightback to reach FA Cup third round",
-    "summary": "Seventh-tier Guiseley score two second-half penalties in five minutes but were unable to overturn a 3-0 deficit as League One Notts County win 4-2 to reach the FA Cup third round.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cr742vw2j3lko?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-07T23:21:30.000Z"
-  },
-  {
-    "slug": "news-9553039a5ca0e7a88e3b",
-    "title": "Somali ref denied World Cup duty is given Conference League game",
-    "summary": "Somali referee Omar Artan is appointed to officiate in the Conference League in a historic moment for European club football.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmx2x612pjx2o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-07T23:04:37.000Z"
-  },
-  {
-    "slug": "news-fefe0b29d4076197fcd2",
-    "title": "AI told the BBC how to build and detonate a bomb",
-    "summary": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.",
-    "link": "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo?at_medium=RSS&at_campaign=rss",
-    "category": "Science",
-    "source": "BBC News",
-    "publishedAt": "2026-12-07T23:02:57.000Z"
-  },
-  {
-    "slug": "news-e5b1688425bf09c65954",
-    "title": "I'm A Celebrity 2026 winner crowned in series final",
-    "summary": "Leigh Francis, Chloe Burrows and Wayne Rooney did battle to be crowned king or queen of the jungle.",
-    "link": "https://www.bbc.co.uk/news/articles/cm8x07r10gd4o?at_medium=RSS&at_campaign=rss",
-    "category": "Culture",
-    "source": "BBC News",
-    "publishedAt": "2026-12-07T22:47:03.000Z"
-  },
-  {
-    "slug": "news-413914c438e9a3cee8e5",
-    "title": "Social media to be banned for under-16s from May",
-    "summary": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
-    "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
-    "category": "Business",
-    "source": "BBC News",
-    "publishedAt": "2026-12-07T22:30:03.000Z"
-  },
-  {
-    "slug": "news-ad884ce708e6e0690c36",
-    "title": "West Indies legend Walsh appointed Zimbabwe coach",
-    "summary": "Zimbabwe appoint West Indies legend Courtney Walsh as head coach of their men's national team.",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/ckq6ejd2p5yro?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-07T22:21:01.000Z"
-  },
-  {
-    "slug": "news-e8d01190ec3fa06e3ed7",
-    "title": "Former England captain Knight retires from cricket",
-    "summary": "Former England captain Heather Knight announces her retirement from cricket at the conclusion of the Women's Big Bash League, having retired from international duty earlier this year.",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cqwy4w0jzvxvo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-07T22:09:33.000Z"
-  },
-  {
-    "slug": "news-2e2cd65ab04fbb777340",
-    "title": "Nasa publishes first images of the Universe from new space telescope",
-    "summary": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
-    "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
-    "category": "Science",
-    "source": "BBC News",
-    "publishedAt": "2026-12-07T21:42:06.000Z"
-  },
-  {
-    "slug": "news-7adb4eb25263064495d3",
-    "title": "Snubs and surprises from this year's Golden Globe nominations",
-    "summary": "Christopher Nolan's film epic The Odyssey leads with nine nominations, as Hollywood's awards season gets fully under way.",
-    "link": "https://www.bbc.co.uk/news/videos/crq8lw1p87y4o?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-07T21:19:41.000Z"
-  },
-  {
-    "slug": "news-493b00bdfd78656bd156",
-    "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-    "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
-    "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-    "category": "Business",
-    "source": "BBC News",
-    "publishedAt": "2026-12-07T21:16:30.000Z"
-  },
-  {
-    "slug": "news-012c077dee287a4a36fe",
-    "title": "Haaland wants to join Barcelona - Tuesday's gossip",
-    "summary": "Erling Haaland has his heart set on a move to Barcelona, Arsenal and Brighton eye AC Milan's Alphadjo Cisse, plus more.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cm8945q31ed1o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-07T21:16:15.000Z"
-  },
-  {
-    "slug": "news-c0588f89b67b8afa62d3",
-    "title": "Golden Globes: The full list of nominations",
-    "summary": "The Odyssey, The Invite and La Bola Negra lead the film nominations, while The Beef tops out the TV categories.",
-    "link": "https://www.bbc.co.uk/news/articles/cx5y1jqn0vg9o?at_medium=RSS&at_campaign=rss",
-    "category": "Culture",
-    "source": "BBC News",
-    "publishedAt": "2026-12-07T21:08:03.000Z"
-  },
-  {
-    "slug": "news-ba93798e5fc92a56d3f6",
-    "title": "White House uses $300m in settlement funds for Trump's DC projects",
-    "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
-    "link": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-07T20:59:09.000Z"
-  },
-  {
-    "slug": "news-4ab08634e4a4c21ca54c",
-    "title": "Two Major League Baseball pitchers convicted in six-figure gambling scheme ",
-    "summary": "The Cleveland Guardians players had been accused of rigging bets placed on individual pitches.",
-    "link": "https://www.bbc.co.uk/news/articles/cwjd78p4v98zo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-07T20:18:42.000Z"
-  },
-  {
-    "slug": "news-3006b7137924af4ceb0d",
-    "title": "What we know about New York subway killing of chef Liang Jie Cai",
-    "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
-    "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-07T20:04:54.000Z"
-  },
-  {
-    "slug": "news-267bb72fcc0cd6b49dfc",
-    "title": "Israel is on the verge of a new government. What next?",
-    "summary": "Gadi Eisenkot says he is ready to form the next government, but there are still a number of hurdles to clear.",
-    "link": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-07T19:41:02.000Z"
-  },
-  {
-    "slug": "news-8d5027d54d1fe097bff9",
-    "title": "Man Utd drawn away to Chelsea in FA Cup third round",
-    "summary": "Manchester United drawn away to Chelsea in the third round of the FA Cup - one of six all-Premier League ties.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cm792j5y2vdvo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-07T19:31:34.000Z"
-  },
-  {
-    "slug": "news-f9138ccb11ebb5a3092f",
-    "title": "The unexpected and surprising details in the 958-page Man City document",
-    "summary": "The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling details.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-07T18:37:10.000Z"
-  },
-  {
-    "slug": "news-1c51e2ae33cf36ab57da",
-    "title": "Dame Prue Leith says Welsh cakes dish was the worst thing she has judged on TV",
-    "summary": "The Great British Bake Off judge says chef Angela Hartnett agreed the pudding was \"a dreadful idea\".",
-    "link": "https://www.bbc.co.uk/news/articles/crgj30z11l51o?at_medium=RSS&at_campaign=rss",
-    "category": "Culture",
-    "source": "BBC News",
-    "publishedAt": "2026-12-07T18:18:45.000Z"
-  },
-  {
-    "slug": "news-b2ec03ba9143fe3e3370",
-    "title": "Banksy tribute to Michael Caine appears in London",
-    "summary": "The graffiti has appeared on a brick wall just off Whitehall and uses two security cameras for eyes.",
-    "link": "https://www.bbc.co.uk/news/articles/cqy7r1j3xxrro?at_medium=RSS&at_campaign=rss",
-    "category": "Culture",
-    "source": "BBC News",
-    "publishedAt": "2026-12-07T18:02:07.000Z"
-  },
-  {
-    "slug": "news-5ddd62f26005e69810c6",
-    "title": "Former South African football star found murdered in Johannesburg",
-    "summary": "Mngomeni's wife raised the alarm on his disappearance after she was unable to reach him.",
-    "link": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-07T17:16:57.000Z"
-  },
-  {
-    "slug": "news-8a0b016218ab46cf156f",
-    "title": "Belgian murderer swaps clothes with daughter to escape prison",
-    "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
-    "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-07T17:08:23.000Z"
-  },
-  {
-    "slug": "news-75cf2a8ea0eca380677f",
-    "title": "Norwich boss Clement to take medical leave from club",
-    "summary": "Norwich City boss Philippe Clement will take a \"period of medical leave\" from his role as head coach, the Championship club have announced.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c60qj9pdzlqeo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-07T16:34:55.000Z"
-  },
-  {
-    "slug": "news-d52eeb9758c6fdf1b33e",
-    "title": "The Odyssey leads Golden Globe nominations as Hollywood awards race kicks off",
-    "summary": "Zendaya, Anne Hathaway and Robert Pattinson are among the stars nominated for acting awards.",
-    "link": "https://www.bbc.co.uk/news/articles/c6kg7wk2mwy3o?at_medium=RSS&at_campaign=rss",
-    "category": "Culture",
-    "source": "BBC News",
-    "publishedAt": "2026-12-07T15:58:57.000Z"
-  },
-  {
-    "slug": "news-1cbfa76153aeef04ea44",
-    "title": "Pochettino criticises Premier League over Yoro injury",
-    "summary": "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-07T15:56:57.000Z"
-  },
-  {
-    "slug": "news-2dafd6881bd60fba5b03",
-    "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-    "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
-    "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-07T15:21:07.000Z"
   }
 ]
