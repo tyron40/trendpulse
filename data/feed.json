@@ -1,5 +1,32 @@
 [
   {
+    "slug": "news-523362927da6fdee61e8",
+    "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+    "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+    "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-25T05:56:40.000Z"
+  },
+  {
+    "slug": "news-63d119cc4b0c11c8ae71",
+    "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+    "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+    "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+    "category": "Science",
+    "source": "BBC News",
+    "publishedAt": "2026-12-25T01:21:15.000Z"
+  },
+  {
+    "slug": "news-4a003715848de2c56789",
+    "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+    "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+    "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-25T00:22:28.000Z"
+  },
+  {
     "slug": "news-c08bc4eb6d6bceead5ee",
     "title": "Paul knocked out before farcical KSI confrontation",
     "summary": "Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe before squaring up to fellow YouTuber KSI on a farcical night in Dubai.",
@@ -16,15 +43,6 @@
     "category": "World",
     "source": "BBC News",
     "publishedAt": "2026-12-24T23:45:25.000Z"
-  },
-  {
-    "slug": "news-63d119cc4b0c11c8ae71",
-    "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
-    "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-    "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-    "category": "Science",
-    "source": "BBC News",
-    "publishedAt": "2026-12-24T23:14:29.000Z"
   },
   {
     "slug": "news-08b3d7fc9fd06275795b",
@@ -2230,23 +2248,5 @@
     "category": "Business",
     "source": "BBC News",
     "publishedAt": "2026-12-21T10:50:14.000Z"
-  },
-  {
-    "slug": "news-ed5a6156b70176f20b1e",
-    "title": "Tottenham agree to sell Richarlison to Trabzonspor ",
-    "summary": "Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about £10m.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-21T10:44:59.000Z"
-  },
-  {
-    "slug": "news-d781f7b5ba46c6fb7774",
-    "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
-    "summary": "It is the third road accident resulting in multiple casualties in the UAE in six weeks.",
-    "link": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-21T10:43:28.000Z"
   }
 ]
