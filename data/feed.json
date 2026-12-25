@@ -1,5 +1,68 @@
 [
   {
+    "slug": "news-1c664f2b5312d48287ef",
+    "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+    "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+    "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+    "category": "Science",
+    "source": "BBC News",
+    "publishedAt": "2026-12-25T21:15:05.000Z"
+  },
+  {
+    "slug": "news-1a50a51f4c0107d9313b",
+    "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+    "summary": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
+    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-25T21:14:34.000Z"
+  },
+  {
+    "slug": "news-274d21c865fa8953e5ab",
+    "title": "Bruce Willis' wife calls for US dementia registry",
+    "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
+    "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+    "category": "Culture",
+    "source": "BBC News",
+    "publishedAt": "2026-12-25T21:01:04.000Z"
+  },
+  {
+    "slug": "news-75e52bf72b46c7325e56",
+    "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+    "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+    "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-25T19:26:38.000Z"
+  },
+  {
+    "slug": "news-e2fb88f15fbc5a71d6a0",
+    "title": "Strictly Come Dancing crowns its Christmas champions",
+    "summary": "The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.",
+    "link": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss",
+    "category": "Culture",
+    "source": "BBC News",
+    "publishedAt": "2026-12-25T18:38:38.000Z"
+  },
+  {
+    "slug": "news-0fdfdd748c105bf03996",
+    "title": "Harry Potter fans and critics give their verdicts on new TV show",
+    "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
+    "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+    "category": "Culture",
+    "source": "BBC News",
+    "publishedAt": "2026-12-25T17:42:42.000Z"
+  },
+  {
+    "slug": "news-133392b9d0b4e85bbfe2",
+    "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+    "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+    "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-25T16:09:00.000Z"
+  },
+  {
     "slug": "news-6945124ab65f2eb95f9e",
     "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
     "summary": "The festive classic tops the chart on the 10th anniversary of singer George Michael's death.",
@@ -22,18 +85,9 @@
     "title": "China warns of global economic chaos over US chip law",
     "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
     "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-    "category": "Technology",
+    "category": "Business",
     "source": "BBC News",
     "publishedAt": "2026-12-25T14:01:20.000Z"
-  },
-  {
-    "slug": "news-1c664f2b5312d48287ef",
-    "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-    "summary": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
-    "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-    "category": "Science",
-    "source": "BBC News",
-    "publishedAt": "2026-12-25T13:26:26.000Z"
   },
   {
     "slug": "news-523362927da6fdee61e8",
@@ -142,6 +196,15 @@
     "category": "World",
     "source": "BBC News",
     "publishedAt": "2026-12-25T00:09:13.000Z"
+  },
+  {
+    "slug": "news-3fcff874eb77be044cfd",
+    "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+    "summary": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
+    "link": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-25T00:02:53.000Z"
   },
   {
     "slug": "news-c08bc4eb6d6bceead5ee",
@@ -2185,68 +2248,5 @@
     "category": "World",
     "source": "BBC News",
     "publishedAt": "2026-12-21T15:23:05.000Z"
-  },
-  {
-    "slug": "news-b9d3e32b0e415bd93cc0",
-    "title": "How to spot the peak of the Ursid meteor shower this week",
-    "summary": "The peak of the last meteor shower of the year is set to light up the night sky this week.",
-    "link": "https://www.bbc.co.uk/weather/articles/c6742x7npkywo?at_medium=RSS&at_campaign=rss",
-    "category": "Science",
-    "source": "BBC News",
-    "publishedAt": "2026-12-21T15:00:51.000Z"
-  },
-  {
-    "slug": "news-b039672c06a6eea8d1b5",
-    "title": "Martinez confirmed as new USA manager",
-    "summary": "Former Portugal boss Roberto Martinez confirmed as the new USA national team manager.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cvp86877252eo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-21T14:52:15.000Z"
-  },
-  {
-    "slug": "news-a590d38281f5b5308167",
-    "title": "US to host Billie Jean King Cup Finals from 2027",
-    "summary": "The Billie Jean King Cup Finals will move to the United States from 2027 in a multi-year deal, World Tennis announces.",
-    "link": "https://www.bbc.co.uk/sport/tennis/articles/c6877g28vw4qo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-21T14:25:59.000Z"
-  },
-  {
-    "slug": "news-1d2353dc06a4b925cea8",
-    "title": "Sale set sail, Itoje's retro role and a dual-sport draw - Prem talking points",
-    "summary": "An action-packed round of Prem Rugby has tightened up the top-four race and thrown up some stellar scores.",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c9p881lynx65o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-21T14:22:07.000Z"
-  },
-  {
-    "slug": "news-44520c54d9b3763c108e",
-    "title": "Striker, centre-back, left-back - rock bottom Man Utd's January transfer plan",
-    "summary": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-21T14:14:15.000Z"
-  },
-  {
-    "slug": "news-8ad5f5688b48b59e1966",
-    "title": "Four Seasons singer Frankie Valli dies aged 92 ",
-    "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-    "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-    "category": "Culture",
-    "source": "BBC News",
-    "publishedAt": "2026-12-21T13:26:08.000Z"
-  },
-  {
-    "slug": "news-987edc3dfee8112eb80f",
-    "title": "Wimbledon expansion plans survive legal challenge",
-    "summary": "The All England Club wants to build 38 new tennis courts and an 8,000-seat stadium in Wimbledon.",
-    "link": "https://www.bbc.co.uk/news/articles/c5744lry7g0po?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-21T13:16:04.000Z"
   }
 ]
