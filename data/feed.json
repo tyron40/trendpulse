@@ -1,5 +1,68 @@
 [
   {
+    "slug": "news-28e6e1df4521213d3f45",
+    "title": "Unlicensed betting sponsors to be banned from Premier League",
+    "summary": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-26T06:07:10.000Z"
+  },
+  {
+    "slug": "news-46fd93d8e7105cd8c395",
+    "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+    "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+    "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-26T05:23:39.000Z"
+  },
+  {
+    "slug": "news-cfb81bea2bb9a5d50327",
+    "title": "Japan's defence minister admits communication failures in soldier's death",
+    "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+    "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-26T05:10:00.000Z"
+  },
+  {
+    "slug": "news-1a50a51f4c0107d9313b",
+    "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+    "summary": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
+    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-26T04:59:12.000Z"
+  },
+  {
+    "slug": "news-f87ae7335213cf90d98e",
+    "title": "Rescuers search for survivors after deadly Ecuador landslides",
+    "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
+    "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-26T03:50:18.000Z"
+  },
+  {
+    "slug": "news-b4b7d56e693152fe1227",
+    "title": "Cockroaches, memes and cricket: What got India talking in 2026",
+    "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
+    "link": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-26T02:46:24.000Z"
+  },
+  {
+    "slug": "news-8848a0120791f8a25608",
+    "title": "German voice actors who fear being dubbed out of existence by AI",
+    "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+    "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+    "category": "Technology",
+    "source": "BBC News",
+    "publishedAt": "2026-12-26T00:15:05.000Z"
+  },
+  {
     "slug": "news-1c664f2b5312d48287ef",
     "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
     "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
@@ -7,15 +70,6 @@
     "category": "Science",
     "source": "BBC News",
     "publishedAt": "2026-12-25T21:15:05.000Z"
-  },
-  {
-    "slug": "news-1a50a51f4c0107d9313b",
-    "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-    "summary": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
-    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-25T21:14:34.000Z"
   },
   {
     "slug": "news-274d21c865fa8953e5ab",
@@ -2194,59 +2248,5 @@
     "category": "World",
     "source": "BBC News",
     "publishedAt": "2026-12-21T17:59:27.000Z"
-  },
-  {
-    "slug": "news-099b41f740ac40da11c3",
-    "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
-    "summary": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
-    "link": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-21T17:38:19.000Z"
-  },
-  {
-    "slug": "news-1ee7a3ad851236fb1f63",
-    "title": "Greenland's PM says plan made in case he was seized by US",
-    "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
-    "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-21T16:47:35.000Z"
-  },
-  {
-    "slug": "news-e4a54b128e68482ee96d",
-    "title": "'She's world class' - Greaves' stock continues to rise",
-    "summary": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
-    "link": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-21T15:59:04.000Z"
-  },
-  {
-    "slug": "news-6055157d4cefa543bd6b",
-    "title": "China vows measures against US laws to restrict AI chip exports",
-    "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-    "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-    "category": "Technology",
-    "source": "BBC News",
-    "publishedAt": "2026-12-21T15:54:41.000Z"
-  },
-  {
-    "slug": "news-841e546ddfd03182bec3",
-    "title": "Stokes named Kolkata Knight Riders captain",
-    "summary": "Kolkata Knight Riders name ex-England skipper Ben Stokes as their captain for the 2027 Indian Premier League.",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/c6p99rexd8kvo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-21T15:34:29.000Z"
-  },
-  {
-    "slug": "news-431c96b37230d4858752",
-    "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
-    "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
-    "link": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-21T15:23:05.000Z"
   }
 ]
