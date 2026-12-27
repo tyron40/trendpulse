@@ -1,30 +1,255 @@
 [
   {
-    "slug": "news-393d1392e4441ab81960",
-    "title": "People killed in crush at Cameroon stadium before Tiakola concert",
-    "summary": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
-    "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+    "slug": "news-f47567dab1f9744c4ebe",
+    "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+    "summary": "At least 10 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+    "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
     "category": "World",
     "source": "BBC News",
-    "publishedAt": "2026-12-27T05:20:03.000Z"
+    "publishedAt": "2026-12-27T15:04:29.000Z"
+  },
+  {
+    "slug": "news-968c31a0c69f6c7e9ee6",
+    "title": "Kennedy 'sore but conscious' after Leopardstown fall",
+    "summary": "Irish jockey Jack Kennedy is \"very sore but conscious\" after a heavy final-flight fall in Sunday's opening race at Leopardstown.",
+    "link": "https://www.bbc.co.uk/sport/horse-racing/articles/cv1jjgxwjzyno?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-27T14:47:32.000Z"
+  },
+  {
+    "slug": "news-100d83b27df883002f98",
+    "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+    "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+    "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+    "category": "Business",
+    "source": "BBC News",
+    "publishedAt": "2026-12-27T14:00:47.000Z"
+  },
+  {
+    "slug": "news-003845e95fe127b960c1",
+    "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+    "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+    "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+    "category": "Science",
+    "source": "BBC News",
+    "publishedAt": "2026-12-27T13:34:38.000Z"
   },
   {
     "slug": "news-c6caf96f59b1a3418f4a",
-    "title": "Hezbollah's top military commander killed in Israeli air strike",
+    "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
     "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
     "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
     "category": "World",
     "source": "BBC News",
-    "publishedAt": "2026-12-27T05:17:18.000Z"
+    "publishedAt": "2026-12-27T12:53:59.000Z"
+  },
+  {
+    "slug": "news-4a0095544ef7f4063eea",
+    "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+    "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+    "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-27T12:01:12.000Z"
+  },
+  {
+    "slug": "news-dbab0cc18c19c1e122f4",
+    "title": "'Tough as teak' - injured Carey helps keep Australia in third Test v NZ",
+    "summary": "Australia wicketkeeper Alex Carey - playing with a broken finger - takes three catches as his side keep themselves in the third Test of the series against New Zealand.",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cqlyy553xed5o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-27T11:22:46.000Z"
+  },
+  {
+    "slug": "news-6e9c8cc217eb8ea69f1d",
+    "title": "Commanders keep play-off hopes alive as Bengals win",
+    "summary": "The Washington Commanders keep their play-off hopes alive and the Cincinnati Bengals close in on confirming a post-season place as they both secure victories.",
+    "link": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-27T10:44:03.000Z"
+  },
+  {
+    "slug": "news-845523a16aeeaed1cd99",
+    "title": "Will 2027 finally see Ireland end hoodoo on biggest stage?",
+    "summary": "From World Cups and Lions tours in Australia, to huge Six Nations games at the Aviva Stadium, there is plenty to look forward to in 2027 for Irish Rugby.",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ck053335mdy9o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-27T10:42:51.000Z"
+  },
+  {
+    "slug": "news-4ae35ab878dd04ee0dc0",
+    "title": "Rare The Hobbit book found in Oxfam sells for £5,200",
+    "summary": "The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.",
+    "link": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o?at_medium=RSS&at_campaign=rss",
+    "category": "Culture",
+    "source": "BBC News",
+    "publishedAt": "2026-12-27T09:59:54.000Z"
+  },
+  {
+    "slug": "news-8914d9820a3108245eae",
+    "title": "The sky's the limit - what can you do with a school that cost £1?",
+    "summary": "The community bought a primary in Kirkcudbright - now it hosts a planetarium, pottery and distillery.",
+    "link": "https://www.bbc.co.uk/news/articles/cqy7rremp6lmo?at_medium=RSS&at_campaign=rss",
+    "category": "Science",
+    "source": "BBC News",
+    "publishedAt": "2026-12-27T09:22:35.000Z"
+  },
+  {
+    "slug": "news-71a67b355a98c127cda9",
+    "title": "Beirut flights to resume after street protests stopped air travel",
+    "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+    "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-27T09:18:03.000Z"
   },
   {
     "slug": "news-e986c20bd5d1efc5df58",
-    "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+    "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
     "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
     "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
     "category": "World",
     "source": "BBC News",
-    "publishedAt": "2026-12-27T00:40:13.000Z"
+    "publishedAt": "2026-12-27T09:13:58.000Z"
+  },
+  {
+    "slug": "news-e7dd44169d8790b1e008",
+    "title": "Chohan to have surgery on facial fracture after team-mate collision",
+    "summary": "English spinner Jafer Chohan will have surgery on a facial fracture after colliding with Sydney Sixers team-mate Lachlan Shaw during their men's Big Bash League game against Brisbane Heat.",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cvwyy4k056plo?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-27T08:45:11.000Z"
+  },
+  {
+    "slug": "news-35cd16d1c24898405bf8",
+    "title": "Five WSL players we should all know about for 2027",
+    "summary": "BBC Sport takes a look at five under-the-radar players in the Women's Super League.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-27T08:35:14.000Z"
+  },
+  {
+    "slug": "news-bb28e622952efd44ad8f",
+    "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+    "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+    "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-27T08:33:11.000Z"
+  },
+  {
+    "slug": "news-1a2405c304544cb4c6ea",
+    "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
+    "summary": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.",
+    "link": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-27T07:58:57.000Z"
+  },
+  {
+    "slug": "news-a78bdad06e8349ff8e79",
+    "title": "Deluxe albums are keeping us hooked - for better or worse",
+    "summary": "Artists are adding to albums to keep us listening, but some critics question the quality of the music.",
+    "link": "https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o?at_medium=RSS&at_campaign=rss",
+    "category": "Culture",
+    "source": "BBC News",
+    "publishedAt": "2026-12-27T07:36:04.000Z"
+  },
+  {
+    "slug": "news-393d1392e4441ab81960",
+    "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+    "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
+    "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+    "category": "Culture",
+    "source": "BBC News",
+    "publishedAt": "2026-12-27T07:26:19.000Z"
+  },
+  {
+    "slug": "news-efe876e6001e15159b42",
+    "title": "Darts ace, 13, 'buzzing' after skills land him share of £10k prize",
+    "summary": "Kian hit a 170 checkout in a £10,000 Big Fish comp but then was told he was not eligible to enter.",
+    "link": "https://www.bbc.co.uk/news/articles/cwddd7vq50l4o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-27T07:25:00.000Z"
+  },
+  {
+    "slug": "news-774cc7d0a85a2f3d6c35",
+    "title": "New Manx scheme could pay landowners to help nature",
+    "summary": "Proposed rules would allow restoration projects to generate carbon credits that could be sold to businesses.",
+    "link": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko?at_medium=RSS&at_campaign=rss",
+    "category": "Science",
+    "source": "BBC News",
+    "publishedAt": "2026-12-27T07:17:44.000Z"
+  },
+  {
+    "slug": "news-69ae052cc3a0fc58fe71",
+    "title": "Beavers and their baby create new wetland habitat",
+    "summary": "It is hoped the family of beavers will protect the area, in Lincolnshire, from floods and drought.",
+    "link": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo?at_medium=RSS&at_campaign=rss",
+    "category": "Science",
+    "source": "BBC News",
+    "publishedAt": "2026-12-27T07:14:48.000Z"
+  },
+  {
+    "slug": "news-7a3e06257f5a023ea52c",
+    "title": "Rise in rare bird sightings part of climate change",
+    "summary": "Egrets, waxwings and spoonbills have been seen in the North East this year.",
+    "link": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo?at_medium=RSS&at_campaign=rss",
+    "category": "Science",
+    "source": "BBC News",
+    "publishedAt": "2026-12-27T07:08:19.000Z"
+  },
+  {
+    "slug": "news-91f90098d1e3f2decab9",
+    "title": "Can putting away digital screens make for a happier life?",
+    "summary": "Many UK adults spend more than four hours online a day - should we do something else with that time?",
+    "link": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo?at_medium=RSS&at_campaign=rss",
+    "category": "Science",
+    "source": "BBC News",
+    "publishedAt": "2026-12-27T06:38:24.000Z"
+  },
+  {
+    "slug": "news-e4a54b128e68482ee96d",
+    "title": "'She's world class' - Greaves' stock continues to rise",
+    "summary": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
+    "link": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-27T06:23:46.000Z"
+  },
+  {
+    "slug": "news-9df3d81dc3d06ff6615f",
+    "title": "Who am I? Plus today's other quizzes",
+    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6kggnredy42o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-27T06:21:42.000Z"
+  },
+  {
+    "slug": "news-79ccfdf04d420ea85d9d",
+    "title": "The basketball player who has a whole tribe watching him",
+    "summary": "RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.",
+    "link": "https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-27T06:16:51.000Z"
+  },
+  {
+    "slug": "news-6df4c9ea2c04903b7bf0",
+    "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+    "summary": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
+    "link": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-27T00:03:03.000Z"
   },
   {
     "slug": "news-0fd3096bec6b263f4bc6",
@@ -45,13 +270,13 @@
     "publishedAt": "2026-12-26T23:06:43.000Z"
   },
   {
-    "slug": "news-71a67b355a98c127cda9",
-    "title": "Beirut suspends all flights as protests block roads again after Christmas pause ",
-    "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-    "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+    "slug": "news-8201378f02f68fa476fa",
+    "title": "Korean food is having a global moment - but is struggling at home",
+    "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
+    "link": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
     "category": "World",
     "source": "BBC News",
-    "publishedAt": "2026-12-26T23:03:13.000Z"
+    "publishedAt": "2026-12-26T23:05:52.000Z"
   },
   {
     "slug": "news-56ac480e664d2cd28bc4",
@@ -124,6 +349,15 @@
     "category": "Sports",
     "source": "BBC Sport",
     "publishedAt": "2026-12-26T22:00:02.000Z"
+  },
+  {
+    "slug": "news-29146e9ffe2b6030ba64",
+    "title": "Will Rangers motor on after contrasting Boxing Day in title race?",
+    "summary": "Rangers open up a four-point lead at the top of the Scottish Premiership with a 10th successive victory as Celtic slip up.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6700elxl58wo?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-26T21:33:58.000Z"
   },
   {
     "slug": "news-913d34f17a64173a4b74",
@@ -261,6 +495,15 @@
     "publishedAt": "2026-12-26T17:15:04.000Z"
   },
   {
+    "slug": "news-898bbb4544b9be5be75e",
+    "title": "Why are tensions high between the US and Cuba right now?",
+    "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+    "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-26T17:10:46.000Z"
+  },
+  {
     "slug": "news-b582805c2dd0d94c0868",
     "title": "Garnacho wants to leave Villa in January - Emery",
     "summary": "Aston Villa boss Unai Emery says Alejandro Garnacho wants to leave the club in the January transfer window.",
@@ -342,15 +585,6 @@
     "publishedAt": "2026-12-26T15:12:08.000Z"
   },
   {
-    "slug": "news-e7dd44169d8790b1e008",
-    "title": "Chohan taken to hospital after collision with team-mate",
-    "summary": "English spinner Jafer Chohan is taken to hospital after colliding with Sydney Sixers team-mate Lachlan Shaw during a Big Bash game.",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cvwyy4k056plo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-26T13:12:51.000Z"
-  },
-  {
     "slug": "news-1a50a51f4c0107d9313b",
     "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
     "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
@@ -387,15 +621,6 @@
     "publishedAt": "2026-12-26T11:13:24.000Z"
   },
   {
-    "slug": "news-6e9c8cc217eb8ea69f1d",
-    "title": "Bears seal play-off spot as Bills close in on AFC top seed",
-    "summary": "The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC top seed after victory on Christmas Day.",
-    "link": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-26T10:13:49.000Z"
-  },
-  {
     "slug": "news-af3ebdc7f40514c2fa3e",
     "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
     "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
@@ -430,6 +655,15 @@
     "category": "Sports",
     "source": "BBC Sport",
     "publishedAt": "2026-12-26T07:54:39.000Z"
+  },
+  {
+    "slug": "news-f2ab2c90e8cf5b5bf679",
+    "title": "From call centre to composing music for Minecraft",
+    "summary": "Jee Choong says the experience of writing music for the world-famous game has been \"overwhelming\".",
+    "link": "https://www.bbc.co.uk/news/articles/cwm2jjzd2yyjo?at_medium=RSS&at_campaign=rss",
+    "category": "Culture",
+    "source": "BBC News",
+    "publishedAt": "2026-12-26T07:27:51.000Z"
   },
   {
     "slug": "news-59b51fad02ca6d227a74",
@@ -565,15 +799,6 @@
     "category": "Culture",
     "source": "BBC News",
     "publishedAt": "2026-12-25T15:19:36.000Z"
-  },
-  {
-    "slug": "news-898bbb4544b9be5be75e",
-    "title": "Why are tensions high between the US and Cuba right now?",
-    "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-    "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-25T14:55:53.000Z"
   },
   {
     "slug": "news-6e48c1f1e40fa63475ff",
@@ -1021,7 +1246,7 @@
     "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
     "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
     "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-    "category": "Science",
+    "category": "Technology",
     "source": "BBC News",
     "publishedAt": "2026-12-24T12:52:12.000Z"
   },
@@ -2023,230 +2248,5 @@
     "category": "Science",
     "source": "BBC News",
     "publishedAt": "2026-12-22T20:13:34.000Z"
-  },
-  {
-    "slug": "news-dbc9daa894462d63be31",
-    "title": "What we know about Ukraine's new ballistic missile",
-    "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-    "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-22T20:04:03.000Z"
-  },
-  {
-    "slug": "news-57a343d66d321d066a12",
-    "title": "Man Utd consider move for England striker Toney",
-    "summary": "England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-22T19:46:42.000Z"
-  },
-  {
-    "slug": "news-5e8480f72e4a03358d9c",
-    "title": "Severe storm to cause major holiday disruption in the US",
-    "summary": "Heavy rain, snowfall and flash flooding are all likely as the storm pushes east across the United States states during the Christmas travel period.",
-    "link": "https://www.bbc.co.uk/news/videos/cvwyy98zn3yeo?at_medium=RSS&at_campaign=rss",
-    "category": "Science",
-    "source": "BBC News",
-    "publishedAt": "2026-12-22T19:30:55.000Z"
-  },
-  {
-    "slug": "news-5191b0af1d820ccedfbf",
-    "title": "Kerr to rejoin Chelsea - just six months after leaving",
-    "summary": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-22T19:28:20.000Z"
-  },
-  {
-    "slug": "news-22718f2105412b4ec652",
-    "title": "Aled Jones 'never thought' childhood hit would still be part of Christmas ",
-    "summary": "The Walking in the Air singer said his career \"went nuts\" after his Top of the Pops debut in 1985.",
-    "link": "https://www.bbc.co.uk/news/articles/cme33wjywn2eo?at_medium=RSS&at_campaign=rss",
-    "category": "Culture",
-    "source": "BBC News",
-    "publishedAt": "2026-12-22T19:18:49.000Z"
-  },
-  {
-    "slug": "news-c40de105b39f2ab8eeaf",
-    "title": "Brook to come out of retirement to face Eubank in Manchester",
-    "summary": "Former world champion Kell Brook comes out of retirement to face fellow Briton Chris Eubank Jr at Manchester's AO Arena on 6 March.",
-    "link": "https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-22T18:46:10.000Z"
-  },
-  {
-    "slug": "news-b92e44493f5db599c6c5",
-    "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-    "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
-    "link": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-22T18:05:19.000Z"
-  },
-  {
-    "slug": "news-7b1def862e29212b8e11",
-    "title": "Six members of Maradona's medical team guilty of contributing to his death",
-    "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-    "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-22T17:58:06.000Z"
-  },
-  {
-    "slug": "news-98beb0e3415db3fa9dd2",
-    "title": "Japan 2035 Rugby World Cup 'would spark Top League boom'",
-    "summary": "The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-22T17:44:23.000Z"
-  },
-  {
-    "slug": "news-6b8cd4d02badc4eb0fdc",
-    "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-    "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
-    "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-22T17:38:10.000Z"
-  },
-  {
-    "slug": "news-58fe1c4d293de5da7590",
-    "title": "Real Madrid's Bellingham given freedom of Dudley",
-    "summary": "The England star receives the freedom of Dudley at the Black Country Living Museum.",
-    "link": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-22T17:29:46.000Z"
-  },
-  {
-    "slug": "news-efa63e8ccad9d7475a04",
-    "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
-    "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
-    "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-    "category": "Technology",
-    "source": "BBC News",
-    "publishedAt": "2026-12-22T17:21:29.000Z"
-  },
-  {
-    "slug": "news-630c4169e856ce8e0539",
-    "title": "Things we learned (and some we didn't) in The Legend of Zelda movie trailer",
-    "summary": "The live-action adaptation of The Legend of Zelda, based on the Nintendo series, is in cinemas in April.",
-    "link": "https://www.bbc.co.uk/news/articles/cx5yy8ep0plpo?at_medium=RSS&at_campaign=rss",
-    "category": "Culture",
-    "source": "BBC News",
-    "publishedAt": "2026-12-22T17:18:30.000Z"
-  },
-  {
-    "slug": "news-dfd84b20bf95e9d3d71f",
-    "title": "Houthis and Yemen government trade blame after strike kills 17",
-    "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
-    "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-22T17:11:51.000Z"
-  },
-  {
-    "slug": "news-ef1d3e2f4e32db9b26d5",
-    "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-    "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
-    "link": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-22T16:41:08.000Z"
-  },
-  {
-    "slug": "news-7d46b3705cee2f1fa23e",
-    "title": "Bellingham on 'unconditional love' for hometown Dudley",
-    "summary": "Jude Bellingham pays tribute to his family and the community he grew up in after being granted the Freedom of the Borough of Dudley.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cvp88ezz2l32o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-22T16:24:56.000Z"
-  },
-  {
-    "slug": "news-76b3e0d900a9fd9b68f8",
-    "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
-    "summary": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-22T15:33:06.000Z"
-  },
-  {
-    "slug": "news-27c766ab67cc14cb1907",
-    "title": "Festive 1p supermarket veg sale causes farmer fury",
-    "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
-    "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-    "category": "Business",
-    "source": "BBC News",
-    "publishedAt": "2026-12-22T15:02:11.000Z"
-  },
-  {
-    "slug": "news-baadec045617bed8a5c9",
-    "title": "Presenter Nick Ferrari thanks TV make-up artists who spotted skin cancer",
-    "summary": "Ferrari says he had skin cancer removed after it was spotted by make-up artists on ITV's This Morning.",
-    "link": "https://www.bbc.co.uk/news/articles/ck5yy3g28epgo?at_medium=RSS&at_campaign=rss",
-    "category": "Culture",
-    "source": "BBC News",
-    "publishedAt": "2026-12-22T14:47:42.000Z"
-  },
-  {
-    "slug": "news-8ae9760aafa5f6005645",
-    "title": "China and EU criticise US move to restrict AI chip exports",
-    "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-    "category": "Business",
-    "source": "BBC News",
-    "publishedAt": "2026-12-22T14:38:28.000Z"
-  },
-  {
-    "slug": "news-9c4ed2d272b24054ff1a",
-    "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-    "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-    "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-22T12:57:35.000Z"
-  },
-  {
-    "slug": "news-0c14eeddb62babbb7524",
-    "title": "The coach leaving his hometown club for the unknown in Romania",
-    "summary": "Coventry coach Alex Rae on his decision to quit the Champ title contenders for Rapid Bucharest in Romania.",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwdrrl74mkj6o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-22T12:55:27.000Z"
-  },
-  {
-    "slug": "news-2c5b0664c53942e4d30a",
-    "title": "Avengers: Doomsday post-credits scene added to all screenings after outcry",
-    "summary": "Many viewers were angered that the scene was only shown on screens branded as Disney's premium format.",
-    "link": "https://www.bbc.co.uk/news/articles/cwy7780gjj2do?at_medium=RSS&at_campaign=rss",
-    "category": "Culture",
-    "source": "BBC News",
-    "publishedAt": "2026-12-22T12:51:13.000Z"
-  },
-  {
-    "slug": "news-9b69f4a36feeff0e3132",
-    "title": "Iran blames US for deadly drone strike in Iraq",
-    "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
-    "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-22T12:47:13.000Z"
-  },
-  {
-    "slug": "news-24256b56590d64cd41e3",
-    "title": "Actor 'giddy' at seeing himself in Adrian Mole",
-    "summary": "James Eeles, from Kidderminster, shares his excitement at appearing in the new Adrian Mole series.",
-    "link": "https://www.bbc.co.uk/news/articles/crlyy52jqxydo?at_medium=RSS&at_campaign=rss",
-    "category": "Culture",
-    "source": "BBC News",
-    "publishedAt": "2026-12-22T12:42:37.000Z"
   }
 ]
