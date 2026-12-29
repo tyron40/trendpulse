@@ -1,5 +1,50 @@
 [
   {
+    "slug": "news-4b3bf4347b8fd6feb65e",
+    "title": "Why has the US struck Cuba and what do we know so far?",
+    "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-29T02:58:07.000Z"
+  },
+  {
+    "slug": "news-c6b098d3d3ffa2034f17",
+    "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+    "summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
+    "link": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+    "category": "Technology",
+    "source": "BBC News",
+    "publishedAt": "2026-12-29T01:44:59.000Z"
+  },
+  {
+    "slug": "news-6bb899dae7ab6626e083",
+    "title": "How Canada is turning its cultural hits into a soft power play",
+    "summary": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
+    "link": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-29T00:08:40.000Z"
+  },
+  {
+    "slug": "news-80787b264e9098e95305",
+    "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+    "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+    "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-29T00:02:30.000Z"
+  },
+  {
+    "slug": "news-1f12dd0034045280253c",
+    "title": "Second seed Van Veen out after superb Gurney comeback",
+    "summary": "Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.",
+    "link": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-28T23:10:35.000Z"
+  },
+  {
     "slug": "news-a3abbaf44218eb26f4b0",
     "title": "Monday Night Club",
     "summary": "Mark Chapman is joined by Chris Sutton, Stephen Warnock and Adam Crafton.",
@@ -7,6 +52,33 @@
     "category": "Sports",
     "source": "BBC Sport",
     "publishedAt": "2026-12-28T21:00:00.000Z"
+  },
+  {
+    "slug": "news-aabc2adedeb3f6718deb",
+    "title": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
+    "summary": "Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras, Manchester United winger Amad Diallo is attracting attention from AC Milan and Atletico Madrid, plus more.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-28T20:08:37.000Z"
+  },
+  {
+    "slug": "news-23c2cf1785fc8505a0d1",
+    "title": "McParland hat-trick helps Northampton past Quins",
+    "summary": "Prem champions Northampton Saints outlast a spirited Harlequins to win an 11-try shootout at Allianz Stadium.",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ckpqqlrnwdjgo?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-28T19:47:10.000Z"
+  },
+  {
+    "slug": "news-03e96a3ae0f6a323af23",
+    "title": "Everton owners at heart of crisis - but Moyes must also take blame",
+    "summary": "Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-28T19:25:37.000Z"
   },
   {
     "slug": "news-7a8e81f22887d72ca529",
@@ -36,15 +108,6 @@
     "publishedAt": "2026-12-28T17:25:57.000Z"
   },
   {
-    "slug": "news-4b3bf4347b8fd6feb65e",
-    "title": "Why has the US struck Cuba and what do we know so far?",
-    "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-    "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-28T16:36:02.000Z"
-  },
-  {
     "slug": "news-6e6245f220ebace40e67",
     "title": "Horner in the running to be Ferrari team boss",
     "summary": "Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.",
@@ -52,15 +115,6 @@
     "category": "Sports",
     "source": "BBC Sport",
     "publishedAt": "2026-12-28T16:25:32.000Z"
-  },
-  {
-    "slug": "news-1f12dd0034045280253c",
-    "title": "Anderson through but Self's dream run ends",
-    "summary": "Teenager Archie Self's dream run at the PDC World Championship is over after a 4-2 defeat by Andrew Gilding, but Gary Anderson is through.",
-    "link": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-28T16:22:33.000Z"
   },
   {
     "slug": "news-f976818f2fe3e265209c",
@@ -244,7 +298,7 @@
   },
   {
     "slug": "news-4dce5960e0102786f92a",
-    "title": "Japan executes man who stabbed 19 people in a care home",
+    "title": "Japan executes man who stabbed 19 people to death in a care home",
     "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
     "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
     "category": "World",
@@ -2194,59 +2248,5 @@
     "category": "Sports",
     "source": "BBC Sport",
     "publishedAt": "2026-12-23T21:39:20.000Z"
-  },
-  {
-    "slug": "news-550a1908bf7f0b25c84b",
-    "title": "Woods to use career money exemption to play on 2027 Tour",
-    "summary": "Tiger Woods choses to activate his top-25 career money list exemption to compete on the 2027 PGA Tour before the deadline on Wednesday.",
-    "link": "https://www.bbc.co.uk/sport/golf/articles/c5n442ze87xdo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-23T21:25:13.000Z"
-  },
-  {
-    "slug": "news-ce899230950ab5b97961",
-    "title": "West Brom 'great escape' hero Hoult dies aged 54",
-    "summary": "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-23T21:14:42.000Z"
-  },
-  {
-    "slug": "news-5adb2f1012046ad75d5e",
-    "title": "BBC appeals to UN against Iran after being called 'military target'",
-    "summary": "The broadcaster says journalists working for its Persian service and their families face escalating threats.",
-    "link": "https://www.bbc.co.uk/news/articles/cm5yy3yleev6o?at_medium=RSS&at_campaign=rss",
-    "category": "Culture",
-    "source": "BBC News",
-    "publishedAt": "2026-12-23T20:17:22.000Z"
-  },
-  {
-    "slug": "news-8c23a6ec2ac10274148a",
-    "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
-    "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
-    "link": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-23T19:55:03.000Z"
-  },
-  {
-    "slug": "news-deacf38e93d1580c7447",
-    "title": "Only eight to go... Ronaldo nears historic landmark with cup final goal",
-    "summary": "Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-23T19:20:34.000Z"
-  },
-  {
-    "slug": "news-24d6a4a88600a77a194d",
-    "title": "Translator used local dialects in Welsh-dubbed Star Wars",
-    "summary": "Star Wars: Gobaith Newydd features the voices of Hollywood stars Matthew Rhys and Rhys Ifans.",
-    "link": "https://www.bbc.co.uk/news/articles/c6800r0kv7xvo?at_medium=RSS&at_campaign=rss",
-    "category": "Culture",
-    "source": "BBC News",
-    "publishedAt": "2026-12-23T19:01:26.000Z"
   }
 ]
