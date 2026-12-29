@@ -1,12 +1,237 @@
 [
   {
+    "slug": "news-696ad47df451b270c123",
+    "title": "Discounter retailer Poundstretcher on brink of administration",
+    "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+    "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+    "category": "Business",
+    "source": "BBC News",
+    "publishedAt": "2026-12-29T11:59:19.000Z"
+  },
+  {
+    "slug": "news-2992aec2667e3e04864a",
+    "title": "Pogba urges legends to stop 'killing' Man Utd in media",
+    "summary": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-29T11:39:58.000Z"
+  },
+  {
+    "slug": "news-5bbedd7247b96f14705f",
+    "title": "Harry Potter series reaches 46.8m global viewers, Skydance says",
+    "summary": "The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.",
+    "link": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss",
+    "category": "Culture",
+    "source": "BBC News",
+    "publishedAt": "2026-12-29T11:27:13.000Z"
+  },
+  {
+    "slug": "news-dc51141fde8b70469cc2",
+    "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+    "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+    "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-29T11:22:35.000Z"
+  },
+  {
+    "slug": "news-1b86ecdae86d9f089fa6",
+    "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+    "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+    "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-29T11:19:52.000Z"
+  },
+  {
+    "slug": "news-ed209ca551b1ae0c0dc1",
+    "title": "BBC faces probe over claims £9m cuts could breach Welsh language standards",
+    "summary": "The investigation will assess whether cuts to Radio Cymru programmes comply with Welsh-language standards.",
+    "link": "https://www.bbc.co.uk/news/articles/cxg55y535y61o?at_medium=RSS&at_campaign=rss",
+    "category": "Culture",
+    "source": "BBC News",
+    "publishedAt": "2026-12-29T11:00:35.000Z"
+  },
+  {
+    "slug": "news-07c1de7b3b146dca48fb",
+    "title": "Misfiring Bath, a Bristol bolter and restart skullduggery - Prem talking points",
+    "summary": "A festive round of fixtures featured big crowds, big moments and movement among the top four in the Prem.",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cjr442zwnqw6o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-29T10:34:07.000Z"
+  },
+  {
+    "slug": "news-d1cd38d2b602ec238497",
+    "title": "Konate on Liverpool exit and wanting to become best in the world",
+    "summary": "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-29T10:11:39.000Z"
+  },
+  {
+    "slug": "news-20d34246a1bcc238adca",
+    "title": "Australian rules player Impey dies in boat accident",
+    "summary": "Australian Football League star Jarman Impey dies at the age of 31 after a boating accident in northern Victoria.",
+    "link": "https://www.bbc.co.uk/sport/articles/c64gg0rjjzjzo?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-29T09:48:37.000Z"
+  },
+  {
+    "slug": "news-8a2f9e2fb28534863ffc",
+    "title": "How life changed for the people behind some of 2026's biggest online trends",
+    "summary": "From pub karaoke to TikTok dances, we hear from the people behind some of the year's most shared moments.",
+    "link": "https://www.bbc.co.uk/news/articles/cm3wg23glz7do?at_medium=RSS&at_campaign=rss",
+    "category": "Culture",
+    "source": "BBC News",
+    "publishedAt": "2026-12-29T09:13:35.000Z"
+  },
+  {
+    "slug": "news-e5a7922554fce0f0805a",
+    "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+    "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
+    "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-29T09:13:04.000Z"
+  },
+  {
+    "slug": "news-97e57eb51beccfd4f322",
+    "title": "From dream debut to Vegas heartbreak - Lindblad's first F1 season",
+    "summary": "Arvid Lindblad reflects on the highs and lows of his debut Formula 1 season, from an emotional first race in Melbourne to a painful mistake in Las Vegas.",
+    "link": "https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-29T08:59:30.000Z"
+  },
+  {
+    "slug": "news-d60d86f0e39b872abb66",
+    "title": "Chiefs bounce back against 49ers as Jags beat Cowboys - NFL week 16",
+    "summary": "The Kansas City Chiefs give the rest of the NFL a timely reminder as a record run of games continues.",
+    "link": "https://www.bbc.co.uk/sport/american-football/articles/cmlyyexgynqpo?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-29T08:53:28.000Z"
+  },
+  {
+    "slug": "news-9ce4ecf2b8eea4b4a4e7",
+    "title": "The potential striker signings that could save a club's season",
+    "summary": "BBC Sport looks at some of the strikers who could be available this January.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-29T08:21:46.000Z"
+  },
+  {
+    "slug": "news-9f3e89c58ceda8a3052e",
+    "title": "Wildlife shelter to honour farmer",
+    "summary": "The project at Bere Marsh Farm, near Shillingstone, was in memory of livestock farmer John Hawtin.",
+    "link": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss",
+    "category": "Science",
+    "source": "BBC News",
+    "publishedAt": "2026-12-29T08:11:52.000Z"
+  },
+  {
+    "slug": "news-c8682498090becf723ab",
+    "title": "The amateur goalkeepers with millions of online fans",
+    "summary": "In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-29T07:32:00.000Z"
+  },
+  {
+    "slug": "news-0a87f028391a95503825",
+    "title": "'Fireball' meteor shower to end the year and start 2027",
+    "summary": "Sky watchers can expect a dazzling start to the new year as the Quadrantid meteor shower peaks between 3 and 4 January.",
+    "link": "https://www.bbc.co.uk/news/videos/c6qxx005l8xlo?at_medium=RSS&at_campaign=rss",
+    "category": "Science",
+    "source": "BBC News",
+    "publishedAt": "2026-12-29T07:06:39.000Z"
+  },
+  {
+    "slug": "news-49f9e3791135b5ac5466",
+    "title": "Stories of Shakespeare theatre donors uncovered",
+    "summary": "The names of American donors who donated to the rebuild of Stratford's theatre are being uncovered.",
+    "link": "https://www.bbc.co.uk/news/articles/cqy889lv8vgro?at_medium=RSS&at_campaign=rss",
+    "category": "Culture",
+    "source": "BBC News",
+    "publishedAt": "2026-12-29T07:05:34.000Z"
+  },
+  {
+    "slug": "news-2f209d5af1899019daed",
+    "title": "Cushendun teenager joins project to save hometown coastline",
+    "summary": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun.",
+    "link": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
+    "category": "Science",
+    "source": "BBC News",
+    "publishedAt": "2026-12-29T06:58:34.000Z"
+  },
+  {
+    "slug": "news-456e6cc0a55aec8329a4",
+    "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
+    "summary": "BBC Sport analyses the circumstances that might dictate Arsenal's transfer business next month and in future windows.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-29T06:53:11.000Z"
+  },
+  {
+    "slug": "news-0bf100953b583412de6f",
+    "title": "Who am I? Plus today's other quizzes",
+    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cw8dd91qg11ro?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-29T06:35:48.000Z"
+  },
+  {
+    "slug": "news-ddf3415b2b7ff2f035cb",
+    "title": "Jesse Eisenberg writing The Debut for Julianne Moore was 'dumb'",
+    "summary": "Jesse Eisenberg writing The Debut for Julianne Moore was 'dumb'",
+    "link": "https://www.bbc.co.uk/news/videos/cqevve3vdex7o?at_medium=RSS&at_campaign=rss",
+    "category": "Culture",
+    "source": "BBC News",
+    "publishedAt": "2026-12-29T06:24:15.000Z"
+  },
+  {
     "slug": "news-4b3bf4347b8fd6feb65e",
     "title": "Why has the US struck Cuba and what do we know so far?",
     "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
     "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
     "category": "World",
     "source": "BBC News",
-    "publishedAt": "2026-12-29T02:58:07.000Z"
+    "publishedAt": "2026-12-29T05:18:53.000Z"
+  },
+  {
+    "slug": "news-eac95f0f1dc265a5078e",
+    "title": "Samantha Morton says being in The Odyssey 'has changed my life'",
+    "summary": "\"I feel like the cat who's got the cream,\" says the actress, who's been nominated for a Golden Globe for her role.",
+    "link": "https://www.bbc.co.uk/news/articles/cm3ww8xqgqjlo?at_medium=RSS&at_campaign=rss",
+    "category": "Culture",
+    "source": "BBC News",
+    "publishedAt": "2026-12-29T04:56:34.000Z"
+  },
+  {
+    "slug": "news-3d19ce7b6f873ad5353a",
+    "title": "The Welshman trying to improve world's second-worst team",
+    "summary": "After working at numerous academies in the UK, 30-year-old Ewan Gunter is trying to develop football on the Caribbean island of Anguilla.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC Sport",
+    "publishedAt": "2026-12-29T04:45:25.000Z"
+  },
+  {
+    "slug": "news-1749fdbcff83cb1b5628",
+    "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe? ",
+    "summary": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
+    "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-29T02:49:28.000Z"
   },
   {
     "slug": "news-c6b098d3d3ffa2034f17",
@@ -16,6 +241,24 @@
     "category": "Technology",
     "source": "BBC News",
     "publishedAt": "2026-12-29T01:44:59.000Z"
+  },
+  {
+    "slug": "news-a247bfb63603bdb32522",
+    "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+    "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+    "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-29T01:41:10.000Z"
+  },
+  {
+    "slug": "news-a12f5c64690e9bb7f461",
+    "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+    "summary": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
+    "link": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-29T01:01:47.000Z"
   },
   {
     "slug": "news-6bb899dae7ab6626e083",
@@ -63,6 +306,24 @@
     "publishedAt": "2026-12-28T20:08:37.000Z"
   },
   {
+    "slug": "news-5b2342bdcf9f7eeb48c9",
+    "title": "Putin admits Russian cruise missile entered Finnish airspace",
+    "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+    "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-28T20:03:17.000Z"
+  },
+  {
+    "slug": "news-64f04935bc0575eb180e",
+    "title": "Sir Tony Robinson to join EastEnders for special appearance",
+    "summary": "The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.",
+    "link": "https://www.bbc.co.uk/news/articles/c65yyv74y2vqo?at_medium=RSS&at_campaign=rss",
+    "category": "Culture",
+    "source": "BBC News",
+    "publishedAt": "2026-12-28T20:00:02.000Z"
+  },
+  {
     "slug": "news-23c2cf1785fc8505a0d1",
     "title": "McParland hat-trick helps Northampton past Quins",
     "summary": "Prem champions Northampton Saints outlast a spirited Harlequins to win an 11-try shootout at Allianz Stadium.",
@@ -88,6 +349,15 @@
     "category": "Sports",
     "source": "BBC Sport",
     "publishedAt": "2026-12-28T19:06:37.000Z"
+  },
+  {
+    "slug": "news-28d1fc357e9e74a70f3d",
+    "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+    "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
+    "link": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC News",
+    "publishedAt": "2026-12-28T19:00:14.000Z"
   },
   {
     "slug": "news-334efa263ae1b3c570a6",
@@ -304,15 +574,6 @@
     "category": "World",
     "source": "BBC News",
     "publishedAt": "2026-12-28T07:15:27.000Z"
-  },
-  {
-    "slug": "news-d60d86f0e39b872abb66",
-    "title": "Chiefs bounce back against 49ers as Jags beat Cowboys - NFL week 16",
-    "summary": "The Kansas City Chiefs give the rest of the NFL a timely reminder as a record run of games continues.",
-    "link": "https://www.bbc.co.uk/sport/american-football/articles/cmlyyexgynqpo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-28T07:15:18.000Z"
   },
   {
     "slug": "news-b6322bc06c0b72489044",
@@ -1576,7 +1837,7 @@
   },
   {
     "slug": "news-999c4c9e729dbb5c9899",
-    "title": "Blundell hits century as New Zealand punish Australia - third Test scorecard",
+    "title": "Smith keeps Australia afloat against New Zealand - third Test scorecard",
     "summary": "Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.",
     "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237191?at_medium=RSS&at_campaign=rss",
     "category": "Sports",
@@ -1987,266 +2248,5 @@
     "category": "Sports",
     "source": "BBC Sport",
     "publishedAt": "2026-12-24T11:18:37.000Z"
-  },
-  {
-    "slug": "news-54fc44b96009b3d89f4c",
-    "title": "Biggest supermoon of 2026 lights up night sky",
-    "summary": "December's full moon, the year's biggest and brightest, peaked in the early hours of Christmas Eve.",
-    "link": "https://www.bbc.co.uk/news/articles/c57448wrem4po?at_medium=RSS&at_campaign=rss",
-    "category": "Science",
-    "source": "BBC News",
-    "publishedAt": "2026-12-24T11:17:16.000Z"
-  },
-  {
-    "slug": "news-2ffe64046e042d941c85",
-    "title": "Final supermoon of 2026 lights up sky across Scotland",
-    "summary": "BBC Weather Watchers caught a glimpse of the Cold Moon between the clouds on Wednesday.",
-    "link": "https://www.bbc.co.uk/news/articles/c3zxxrypp5j7o?at_medium=RSS&at_campaign=rss",
-    "category": "Science",
-    "source": "BBC News",
-    "publishedAt": "2026-12-24T11:02:29.000Z"
-  },
-  {
-    "slug": "news-8c0c1b6b7936a35b8594",
-    "title": "Bonnie Tyler's family give 100 Christmas hampers to hospital staff who cared for her",
-    "summary": "Hospital de Faro thanked the singer's family for the \"gesture of recognition and affection\".",
-    "link": "https://www.bbc.co.uk/news/articles/cjy55lwvqpwyo?at_medium=RSS&at_campaign=rss",
-    "category": "Culture",
-    "source": "BBC News",
-    "publishedAt": "2026-12-24T10:57:27.000Z"
-  },
-  {
-    "slug": "news-e5933c6cd2ff88576764",
-    "title": "'Fighting on Christmas Day' - Cameron on Mayer rematch",
-    "summary": "British world champion Chantelle Cameron will swap festive traditions for a Christmas Day rematch with American Mikaela Mayer in Dubai.",
-    "link": "https://www.bbc.co.uk/sport/boxing/articles/cwkgr4v3kz3go?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-24T09:29:45.000Z"
-  },
-  {
-    "slug": "news-f82c2013b346ae75aea1",
-    "title": "How 'the Beyonce of Somalia' was targeted by a terror group",
-    "summary": "Boxer Ramla Ali became Somalia's first female world champion in any sport in November, but she was already a hero in her homeland.",
-    "link": "https://www.bbc.co.uk/sport/boxing/articles/ck62254g6wyzo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-24T08:40:13.000Z"
-  },
-  {
-    "slug": "news-bcb590a5c9e648ee1b62",
-    "title": "Ex-UFC fighter Poirier says he has brain damage",
-    "summary": "Former UFC fighter Dustin Poirier says he is dealing with permanent brain damage - 17 months after retiring from mixed martial arts.",
-    "link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/cw8ddm600evno?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-24T08:13:28.000Z"
-  },
-  {
-    "slug": "news-685aec3b9c7c8482220a",
-    "title": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
-    "summary": "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-24T07:57:18.000Z"
-  },
-  {
-    "slug": "news-99405c9d54a85c9d834d",
-    "title": "Welsh sports quiz: 12 months, 12 questions, how many can you get?",
-    "summary": "We take you through 2026 month by month to see how well you can remember some of the highlights of Welsh sport over the past year.",
-    "link": "https://www.bbc.co.uk/sport/articles/cmgre828ggk4o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-24T07:41:55.000Z"
-  },
-  {
-    "slug": "news-994b8c3c228916397be8",
-    "title": "Weekly sports quiz: When were Man Utd last bottom at Christmas?",
-    "summary": "How much attention have you paid to what's happened in the world of sport over the past seven days?",
-    "link": "https://www.bbc.co.uk/sport/articles/cmdeen04w042o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-24T07:23:37.000Z"
-  },
-  {
-    "slug": "news-0db27affaf627295f4d2",
-    "title": "How a small audio drama studio is landing big names",
-    "summary": "Miriam Margolyes, Tom Baker and Alfred Molina are among the stars behind the mic at the Luton studio.",
-    "link": "https://www.bbc.co.uk/news/articles/cmlydqkk7gdko?at_medium=RSS&at_campaign=rss",
-    "category": "Culture",
-    "source": "BBC News",
-    "publishedAt": "2026-12-24T06:46:25.000Z"
-  },
-  {
-    "slug": "news-3061ea029290441a77d3",
-    "title": "Tracy Beaker star's struggle with perimenopause at 34",
-    "summary": "Dani Harmer says an important lesson has been to have the confidence to advocate for herself.",
-    "link": "https://www.bbc.co.uk/news/articles/c5n4e0ede7ewo?at_medium=RSS&at_campaign=rss",
-    "category": "Culture",
-    "source": "BBC News",
-    "publishedAt": "2026-12-24T06:28:22.000Z"
-  },
-  {
-    "slug": "news-dc4daef7f8f728ed30cf",
-    "title": "Take on BBC Sport's Christmas crossword",
-    "summary": "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.",
-    "link": "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-24T06:27:38.000Z"
-  },
-  {
-    "slug": "news-a1a7318d99812a4f756f",
-    "title": "Oh yes it is! Panto proving a lifeline for theatres",
-    "summary": "Every boo and cheer, and every ticket sold, gives support throughout the year, theatres tell the BBC.",
-    "link": "https://www.bbc.co.uk/news/articles/cm0ev3nd7qqgo?at_medium=RSS&at_campaign=rss",
-    "category": "Culture",
-    "source": "BBC News",
-    "publishedAt": "2026-12-24T06:24:36.000Z"
-  },
-  {
-    "slug": "news-29d9ad28b2f0f0eebe5f",
-    "title": "Who am I? Plus today's other quizzes",
-    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/crlyy454l2dlo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-24T06:22:07.000Z"
-  },
-  {
-    "slug": "news-7484c6978b9a715c25b5",
-    "title": "Yeboah, Asprilla, Wanchope - who is your club's cult hero?",
-    "summary": "Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-24T06:20:16.000Z"
-  },
-  {
-    "slug": "news-07be282725adda61fd13",
-    "title": "Beavers return to valley after 500-year absence",
-    "summary": "The family of beavers is making their home on a 2,500-acre estate in West Yorkshire",
-    "link": "https://www.bbc.co.uk/news/articles/cr1553welkl7o?at_medium=RSS&at_campaign=rss",
-    "category": "Science",
-    "source": "BBC News",
-    "publishedAt": "2026-12-24T06:17:34.000Z"
-  },
-  {
-    "slug": "news-7cbb278948bdea02beeb",
-    "title": "Are female athletes being left behind in battle for brand power?",
-    "summary": "Just 16 of SportsPro's annual list of 50 most marketable athletes were women - BBC Sport looks at why that is and what can be done to close the gap.",
-    "link": "https://www.bbc.co.uk/sport/tennis/articles/c61k9lmw8m38o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-24T06:15:01.000Z"
-  },
-  {
-    "slug": "news-5d88da0edeedf95f3375",
-    "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
-    "summary": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
-    "link": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-24T04:06:39.000Z"
-  },
-  {
-    "slug": "news-e0e4f03e113c347b5d9c",
-    "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-    "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
-    "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-    "category": "Business",
-    "source": "BBC News",
-    "publishedAt": "2026-12-24T03:20:17.000Z"
-  },
-  {
-    "slug": "news-3d4e372d821f4258e9ee",
-    "title": "Clint Eastwood: The Man with No Name who became a giant of American cinema",
-    "summary": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
-    "link": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
-    "category": "Culture",
-    "source": "BBC News",
-    "publishedAt": "2026-12-24T03:00:39.000Z"
-  },
-  {
-    "slug": "news-439e391ba4439c74d05b",
-    "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
-    "summary": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
-    "link": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
-    "category": "Science",
-    "source": "BBC News",
-    "publishedAt": "2026-12-24T02:24:17.000Z"
-  },
-  {
-    "slug": "news-b2bb0aa6c959ab0b56d7",
-    "title": "Notable deaths 2026",
-    "summary": "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.",
-    "link": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
-    "category": "Culture",
-    "source": "BBC News",
-    "publishedAt": "2026-12-24T00:09:06.000Z"
-  },
-  {
-    "slug": "news-395073e8ec3fd7f08366",
-    "title": "'Shark or seal?' - Sanderson on Sale's form turnaround",
-    "summary": "Alex Sanderson has challenged his team to adopt the mindset of a predator as they seek a top-four Prem spot.",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c50mmzv7z930o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-23T23:43:57.000Z"
-  },
-  {
-    "slug": "news-4f15e726888d972e0725",
-    "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
-    "summary": "Japan has its version of Christmas - with lights, cake and, often, a date",
-    "link": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-23T23:00:52.000Z"
-  },
-  {
-    "slug": "news-0c3d5fe2c556a6b58e65",
-    "title": "The complicated politics of Clint Eastwood",
-    "summary": "The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.",
-    "link": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-23T22:56:45.000Z"
-  },
-  {
-    "slug": "news-3ead73366c77e38386ed",
-    "title": "The doctor taking on India's healthcare giants to save children",
-    "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
-    "link": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC News",
-    "publishedAt": "2026-12-23T22:54:43.000Z"
-  },
-  {
-    "slug": "news-de536e02b260d4ca50c9",
-    "title": "Van Gerwen through but seeds tumble at Ally Pally",
-    "summary": "Three-time winner Michael van Gerwen produces a clinical display to move into the PDC World Championship last 32, but there are also major upsets.",
-    "link": "https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-23T21:57:25.000Z"
-  },
-  {
-    "slug": "news-366adc80d6715fe89b83",
-    "title": "Morgan Rogers 'grateful' to receive civic honour",
-    "summary": "Dudley Borough Council awards its highest honour to Halesowen-born footballer Morgan Rogers.",
-    "link": "https://www.bbc.co.uk/news/articles/cx988e1vrjreo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-23T21:40:37.000Z"
-  },
-  {
-    "slug": "news-77f42eb01f156b9edbee",
-    "title": "Man Utd push for January Nunez deal - Thursday's gossip",
-    "summary": "Manchester United boss Mauricio Pochettino pushing to sign Darwin Nunez, Everton not prepared to sell Michael Keane despite Crystal Palace interest, Liverpool closely monitoring Lamine Camara, plus more.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC Sport",
-    "publishedAt": "2026-12-23T21:39:20.000Z"
   }
 ]
